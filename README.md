@@ -1,6 +1,6 @@
 ### Hi there, I'm biscet and I javascript developer 🤩
 
-- 👀 I’m currently working on a Instagram clone!
+- 👀 I’m currently working on a [Instagram clone][currentwork]!
 - 💪 I’m currently learning everything 🤤
 - 🥅 2020 Goals: Learn frameworks with enthusiasm
 
@@ -37,3 +37,7 @@
 
 <br />
 <br />
+
+---
+
+[currentwork]: https://github.com/biscet/React-InstagramClone
