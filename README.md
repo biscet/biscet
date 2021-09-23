@@ -1,8 +1,7 @@
-### Hi there, I'm biscet and I javascript developer 🤩
+### Welcome, my name is biscet. I'm javascript developer 🤩
 
 - 👀 I’m currently working on a [Instagram clone][currentwork]!
 - 💪 I’m currently learning everything 🤤
-- 🥅 2020 Goals: Learn frameworks with enthusiasm
 
 ### Contact
 
@@ -33,7 +32,7 @@
 <img align="left" alt="Webpack" width="30px" src="https://raw.githubusercontent.com/webpack/media/master/logo/icon-square-big.png" />
 <img align="left" alt="Firebase" width="30px" src="https://img.icons8.com/color/452/firebase.png" />
 <img align="left" alt="GitLab" width="30px" src="https://cdn.worldvectorlogo.com/logos/gitlab.svg" />
-<img align="left" alt="Docker" width="30px" src="https://www.iconfinder.com/data/icons/logos-and-brands/512/97_Docker_logo_logos-512.png" />
+<img align="left" alt="Docker" width="30px" src="https://cdn4.iconfinder.com/data/icons/vector-brand-logos/40/Docker-256.png" />
 
 <br />
 <br />
