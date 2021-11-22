@@ -1,6 +1,6 @@
 ### Welcome, my name is biscet. I'm javascript developer 🤩
 
-- 👀 I’m currently working on a [Instagram clone][currentwork]!
+- 👀 I’m currently working on a [Music Freelance App][currentwork]!
 - 💪 I’m currently learning everything 🤤
 
 ### Contact
@@ -22,6 +22,7 @@
 <img align="left" alt="GitKraker" width="26px" src="https://icons.iconarchive.com/icons/papirus-team/papirus-apps/512/gitkraken-icon.png" />
 
 <br />
+<br />
 
 ### ┕ secondary:
 
@@ -39,4 +40,4 @@
 
 ---
 
-[currentwork]: https://github.com/biscet/React-InstagramClone
+[currentwork]: https://github.com/biscet/React-MusicFreelance
