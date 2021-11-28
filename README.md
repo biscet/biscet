@@ -1,6 +1,6 @@
 ### Welcome, my name is biscet. I'm javascript developer 🤩
 
-- 👀 I’m currently working on a [Music Freelance App][currentwork]!
+- 👀 I’m currently working on a [React boilerplate][]!
 - 💪 I’m currently learning everything 🤤
 
 ### Contact
