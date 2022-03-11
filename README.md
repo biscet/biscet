@@ -1,7 +1,7 @@
 ### Welcome, my name is biscet. I'm javascript developer 🤩
 
-- 👀 I’m currently working on a [React boilerplate]!
-- 💪 I’m currently learning everything 🤤
+- 👀 I’m currently looking for a job!
+- 💪 I’m currently ready to learn.
 
 ### Contact
 
