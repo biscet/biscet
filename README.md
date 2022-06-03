@@ -1,6 +1,5 @@
 ### Welcome, my name is biscet. I'm javascript developer 🤩
 
-- 👀 I’m currently looking for a job!
 - 💪 I’m currently ready to learn.
 
 ### Contact
