@@ -44,7 +44,3 @@
 
 <br />
 <br />
-
----
-
-[currentwork]: https://github.com/biscet/React-MusicFreelance
