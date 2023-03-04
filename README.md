@@ -3,10 +3,6 @@
 - 🔭 I’m currently working on ReactJS, SCSS, Redux, Effector, NodeJS, Express and etc.
 - 💪 I’m currently focus to my job.
 
-### Contact
-
-[Email](mailto:befealmellow@gmail.com)
-
 ### Tech stack:
 <img align="left" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/2300px-React-icon.svg.png" alt="react" width="45" height="40" style="padding-right:10px;"/>
 <img align="left" src="https://cdn.iconscout.com/icon/free/png-256/node-js-1174925.png" alt="node" width="40" height="40" style="padding-right:10px;"/>
@@ -26,13 +22,8 @@
 Others tech stack: Atomic Route / Lodash (Custom) / Axios / i18n (Custom) / FarFetched / Konva / Styled Components / NextJS / Webpack and etc.
 
 <br />
+<br />
 
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=biscet&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark" alt="ovi" />
+### Contact
 
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
+[Email](mailto:befealmellow@gmail.com)
