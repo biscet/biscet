@@ -24,6 +24,8 @@ Atomic Route / Lodash (Custom) / Axios / i18n (Custom) / FarFetched / Konva / St
 
 ---
 
+<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs?username=biscet&show_icons=true&locale=en&layout=compact&theme=chartreuse-dark" alt="ovi" />
+
 ### Contact
 
 [Email](mailto:befealmellow@gmail.com)
