@@ -1,5 +1,7 @@
 ### Welcome, my name is biscet. I'm javascript developer 🤩
 
+- 🔭 I’m currently working on ReactJS, SCSS, Redux, Effector, NodeJS, Express and etc.
+- ⚡ Fun fact: ... I am Funny and I love to Code.
 - 💪 I’m currently focus to my job.
 
 ### Contact
