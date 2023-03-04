@@ -14,8 +14,8 @@ ReactJS / Effector / Patronum / Atomic Route / SCSS / Lodash ( Custom ) / Axios
 
 ### ┕ secondary:
 
-Storybook / Tailwind / Material UI / Apexcharts / Konva / i18n ( Custom ) / FarFetched
+Redux / Storybook / Tailwind / Material UI / Apexcharts / Konva / i18n ( Custom ) / FarFetched
 
 ### ┕ thirdy:
 
-Redux / Autodesk API / NodeJS / Express / MongoDB / Django Template ( SSR ) / Styled Components / TypeScript / NextJS / Webpack
+Autodesk API / NodeJS / Express / MongoDB / Django Template ( SSR ) / Styled Components / TypeScript / NextJS / Webpack and etc.
