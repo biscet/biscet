@@ -23,8 +23,7 @@
 
 Atomic Route / Lodash (Custom) / Axios / i18n (Custom) / FarFetched / Konva / Styled Components / NextJS / Webpack and etc.
 
-<br />
-<br />
+---
 
 ### Contact
 
