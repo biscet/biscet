@@ -11,12 +11,12 @@
 
 ### ┕ basic:
 
-ReactJS / Effector / Patronum / Atomic Route / SCSS / Lodash ( Custom ) / Axios
+* ReactJS / Effector / Patronum / Atomic Route / SCSS / Lodash ( Custom ) / Axios
 
 ### ┕ secondary:
 
-Redux / Storybook / Tailwind / Material UI / Apexcharts / Konva / i18n ( Custom ) / FarFetched
+* Redux / Storybook / Tailwind / Material UI / Apexcharts / Konva / i18n ( Custom ) / FarFetched
 
 ### ┕ thirdy:
 
-Autodesk API / NodeJS / Express / MongoDB / Django Template ( SSR ) / Styled Components / TypeScript / NextJS / Webpack and etc.
+* Autodesk API / NodeJS / Express / MongoDB / Django Template ( SSR ) / Styled Components / TypeScript / NextJS / Webpack and etc.
