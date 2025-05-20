@@ -1,4 +1,4 @@
-### Welcome, my name is biscet. I'm javascript developer 🤩
+### Welcome, my name is biscet. I'm javascript / typescript developer 🤩
 
 - 🔭 I’m currently working on ReactJS, SCSS, Redux, Effector, NodeJS, Express and etc.
 - 💪 I’m currently focus to my job.
