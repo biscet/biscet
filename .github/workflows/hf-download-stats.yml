@@ -28,14 +28,14 @@ jobs:
       - name: Update downloads from Hugging Face API
         run: python .github/scripts/update_hf_downloads.py
 
-      - name: Commit changes if counts changed
+      - name: Commit updated profile assets and statistics
         run: |
           if git diff --quiet -- README.md; then
-            echo "No README changes."
+            echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git commit -m "chore: refresh Hugging Face all-time downloads"
+          git commit -m "chore: refresh profile statistics"
           git push
