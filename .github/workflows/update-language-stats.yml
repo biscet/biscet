@@ -26,7 +26,9 @@ jobs:
 
       - name: Generate language cards from public and private repositories
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           LANGUAGE_STATS_TOKENS: ${{ secrets.LANGUAGE_STATS_TOKENS }}
+          OBORO_LANGUAGE_STATS_TOKEN: ${{ secrets.OBORO_LANGUAGE_STATS_TOKEN }}
         run: node .github/scripts/update-language-stats.mjs
 
       - name: Commit generated cards and updated README

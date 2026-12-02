@@ -3,10 +3,18 @@ import { createHash } from 'node:crypto';
 
 const repositoryName = process.env.GITHUB_REPOSITORY || 'biscet/biscet';
 const branchName = process.env.GITHUB_REF_NAME || 'master';
+const profileOwner = 'biscet';
+const organization = 'OboroAI';
+const owners = new Set([profileOwner, organization.toLowerCase()]);
 const tokens = [...new Set((process.env.LANGUAGE_STATS_TOKENS || '').trim().split(/\s+/).filter(Boolean))];
+const organizationToken = process.env.OBORO_LANGUAGE_STATS_TOKEN ?? tokens[0];
 
 if (tokens.length === 0) {
   throw new Error('Add the LANGUAGE_STATS_TOKENS repository secret before running this workflow.');
+}
+
+if (!organizationToken) {
+  throw new Error('Set OBORO_LANGUAGE_STATS_TOKEN to a token with metadata access to all OboroAI repositories.');
 }
 
 async function githubGet(token, path) {
@@ -25,36 +33,35 @@ async function githubGet(token, path) {
   return response.json();
 }
 
-async function listAccessibleRepositories(token) {
-  const results = [];
-  for (let page = 1; page <= 100; page += 1) {
-    const query = new URLSearchParams({
-      affiliation: 'owner,collaborator,organization_member',
-      per_page: '100',
-      page: String(page),
-    });
-    const batch = await githubGet(token, '/user/repos?' + query);
+const repositories = new Map();
+
+async function collectRepositories(token, path, filters) {
+  for (let page = 1; ; page += 1) {
+    const query = new URLSearchParams({ ...filters, per_page: '100', page: String(page) });
+    const batch = await githubGet(token, path + '?' + query);
     if (!Array.isArray(batch)) throw new Error('Unexpected GitHub repositories response.');
-    results.push(...batch);
-    if (batch.length < 100) return results;
+
+    for (const repository of batch) {
+      if (owners.has(repository.owner.login.toLowerCase()) && !repositories.has(repository.id)) {
+        repositories.set(repository.id, { repository, token });
+      }
+    }
+    if (batch.length < 100) return;
   }
-  throw new Error('Repository pagination limit exceeded.');
 }
 
-const repositories = new Map();
 for (const token of tokens) {
-  for (const repository of await listAccessibleRepositories(token)) {
-    if (
-      repository.fork ||
-      repository.archived ||
-      repository.disabled ||
-      repository.full_name.toLowerCase() === repositoryName.toLowerCase()
-    ) continue;
-    if (!repositories.has(repository.id)) {
-      repositories.set(repository.id, { repository, token });
-    }
-  }
+  await collectRepositories(token, '/user/repos', {
+    affiliation: 'owner,collaborator,organization_member',
+    visibility: 'all',
+  });
 }
+
+// Public projects can be visible even when the token holder has no affiliation.
+const publicToken = process.env.GITHUB_TOKEN || tokens[0];
+await collectRepositories(publicToken, '/users/' + profileOwner + '/repos', { type: 'owner' });
+await collectRepositories(organizationToken, '/orgs/' + organization + '/repos', { type: 'all' });
+
 if (repositories.size === 0) {
   throw new Error('No accessible repositories. Check token repository selection and permissions.');
 }
@@ -186,4 +193,4 @@ if (!pattern.test(originalReadme)) {
 const updatedReadme = originalReadme.replace(pattern, card);
 if (updatedReadme !== originalReadme) await writeFile('README.md', updatedReadme);
 
-console.log('Language cards refreshed. Repositories counted: ' + repositoriesWithLanguages + '. Languages found: ' + sorted.length + '.');
+console.log('Language cards refreshed. Repositories checked: ' + repositories.size + '. With language data: ' + repositoriesWithLanguages + '. Languages found: ' + sorted.length + '.');
