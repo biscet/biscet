@@ -1,8 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 
-const repositoryName = process.env.GITHUB_REPOSITORY || 'biscet/biscet';
-const branchName = process.env.GITHUB_REF_NAME || 'master';
 const profileOwner = 'biscet';
 const organization = 'OboroAI';
 const owners = new Set([profileOwner, organization.toLowerCase()]);
@@ -170,9 +168,8 @@ await Promise.all([
 ]);
 
 const fingerprint = createHash('sha256').update(darkSvg + lightSvg).digest('hex').slice(0, 12);
-const rawBase = 'https://raw.githubusercontent.com/' + repositoryName + '/' + branchName + '/assets/';
-const darkUrl = rawBase + 'languages-dark.svg?v=' + fingerprint;
-const lightUrl = rawBase + 'languages-light.svg?v=' + fingerprint;
+const darkUrl = 'assets/languages-dark.svg?v=' + fingerprint;
+const lightUrl = 'assets/languages-light.svg?v=' + fingerprint;
 const card = [
   '<!-- PRIVATE_LANGUAGE_STATS:START -->',
   '<picture>',

@@ -1,4 +1,4 @@
-[<img align="right" alt="Portfolio" title="Portfolio" src="https://img.shields.io/website?logo=io&label=MYPORTFOLIO&style=for-the-badge&url=https%3A%2F%2Fbiscet-prtfl.vercel.app%2F" />][website]
+[<img align="right" alt="Portfolio" title="Portfolio" src="assets/icons/portfolio.svg" />][website]
 
 ## Hey, I'm Egor Prokhorov
 
@@ -27,29 +27,29 @@ I fine-tune models, prepare datasets, and optimize inference for local and cloud
 </tr>
 <tr>
 <td width="210"><strong>AI&nbsp;platforms</strong></td>
-<td width="9999"><a href="https://venice.ai/"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/venice-color.svg" alt="Venice" title="Venice" width="32" height="32" /></a>&nbsp;
-<a href="https://chatgpt.com/"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-avatar/avatars/openai.webp" alt="ChatGPT" title="ChatGPT" width="32" height="32" /></a>&nbsp;
-<a href="https://gemini.google.com/"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/gemini-color.svg" alt="Gemini" title="Gemini" width="32" height="32" /></a>&nbsp;
-<a href="https://www.perplexity.ai/"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/perplexity-color.svg" alt="Perplexity" title="Perplexity" width="32" height="32" /></a></td>
+<td width="9999"><a href="https://venice.ai/"><img src="assets/icons/venice.svg" alt="Venice" title="Venice" width="32" height="32" /></a>&nbsp;
+<a href="https://chatgpt.com/"><img src="assets/icons/chatgpt.webp" alt="ChatGPT" title="ChatGPT" width="32" height="32" /></a>&nbsp;
+<a href="https://gemini.google.com/"><img src="assets/icons/gemini.svg" alt="Gemini" title="Gemini" width="32" height="32" /></a>&nbsp;
+<a href="https://www.perplexity.ai/"><img src="assets/icons/perplexity.svg" alt="Perplexity" title="Perplexity" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td width="210"><strong>Search&nbsp;&amp;&nbsp;chat</strong></td>
-<td width="9999"><a href="https://github.com/ItzCrazyKns/Vane"><img src="https://raw.githubusercontent.com/ItzCrazyKns/Vane/master/src/app/favicon.ico" alt="Vane" title="Vane" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/LibreChat-AI/LibreChat"><img src="https://raw.githubusercontent.com/LibreChat-AI/LibreChat/main/client/public/assets/logo.svg" alt="LibreChat" title="LibreChat" width="32" height="32" /></a></td>
+<td width="9999"><a href="https://github.com/ItzCrazyKns/Vane"><img src="assets/icons/vane.png" alt="Vane" title="Vane" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/LibreChat-AI/LibreChat"><img src="assets/icons/librechat.svg" alt="LibreChat" title="LibreChat" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td width="210"><strong>Images&nbsp;&amp;&nbsp;workflows</strong></td>
-<td width="9999"><a href="https://github.com/Comfy-Org/ComfyUI"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/comfyui-color.svg" alt="ComfyUI" title="ComfyUI" width="32" height="32" /></a></td>
+<td width="9999"><a href="https://github.com/Comfy-Org/ComfyUI"><img src="assets/icons/comfyui.svg" alt="ComfyUI" title="ComfyUI" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td width="210"><strong>Music&nbsp;&amp;&nbsp;audio</strong></td>
-<td width="9999"><a href="https://github.com/ace-step/ACE-Step-DAW"><img src="https://raw.githubusercontent.com/ace-step/ACE-Step-DAW/main/public/logo-192.png" alt="ACE-Step DAW" title="ACE-Step DAW" width="32" height="32" /></a></td>
+<td width="9999"><a href="https://github.com/ace-step/ACE-Step-DAW"><img src="assets/icons/ace-step-daw.png" alt="ACE-Step DAW" title="ACE-Step DAW" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td width="210"><strong>Fine&#8209;tuning&nbsp;&amp;&nbsp;training</strong></td>
-<td width="9999"><a href="https://github.com/unslothai/unsloth"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/unsloth-color.svg" alt="Unsloth" title="Unsloth" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/hiyouga/LlamaFactory"><img src="https://raw.githubusercontent.com/hiyouga/LlamaFactory/main/assets/logo.png" alt="LLaMA-Factory" title="LLaMA-Factory" width="112" height="32" /></a>&nbsp;
-<a href="https://github.com/huggingface/transformers"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/huggingface-color.svg" alt="Transformers" title="Transformers" width="32" height="32" /></a></td>
+<td width="9999"><a href="https://github.com/unslothai/unsloth"><img src="assets/icons/unsloth.svg" alt="Unsloth" title="Unsloth" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/hiyouga/LlamaFactory"><img src="assets/icons/llama-factory.png" alt="LLaMA-Factory" title="LLaMA-Factory" width="112" height="32" /></a>&nbsp;
+<a href="https://github.com/huggingface/transformers"><img src="assets/icons/transformers.svg" alt="Transformers" title="Transformers" width="32" height="32" /></a></td>
 </tr>
 </tbody>
 </table>
@@ -113,68 +113,68 @@ I fine-tune models, prepare datasets, and optimize inference for local and cloud
 <tbody>
 <tr>
 <td><strong>Languages</strong></td>
-<td width="9999"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="32" height="32" />&nbsp;
-<img src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png" alt="TypeScript" title="TypeScript" width="32" height="32" />&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="32" height="32" />&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="32" height="32" /></td>
+<td width="9999"><img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="32" height="32" />&nbsp;
+<img src="assets/icons/typescript.png" alt="TypeScript" title="TypeScript" width="32" height="32" />&nbsp;
+<img src="assets/icons/python.svg" alt="Python" title="Python" width="32" height="32" />&nbsp;
+<img src="assets/icons/cplusplus.svg" alt="C++" title="C++" width="32" height="32" /></td>
 <td><strong>AI &amp; ML</strong></td>
-<td width="9999"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="32" height="32" />&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" title="NumPy" width="32" height="32" /></td>
+<td width="9999"><img src="assets/icons/pytorch.svg" alt="PyTorch" title="PyTorch" width="32" height="32" />&nbsp;
+<img src="assets/icons/numpy.svg" alt="NumPy" title="NumPy" width="32" height="32" /></td>
 </tr>
 <tr>
 <td><strong>Web &amp; mobile</strong></td>
-<td width="9999"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="32" height="32" />&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/reactnative/reactnative-original.svg" alt="React Native" title="React Native" width="32" height="32" />&nbsp;
-<img src="https://cdn.simpleicons.org/expo/64748B" alt="Expo" title="Expo" width="32" height="32" />&nbsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Vue.png" alt="Vue" title="Vue" width="32" height="32" /></td>
+<td width="9999"><img src="assets/icons/react.svg" alt="React" title="React" width="32" height="32" />&nbsp;
+<img src="assets/icons/react-native.svg" alt="React Native" title="React Native" width="32" height="32" />&nbsp;
+<img src="assets/icons/expo.svg" alt="Expo" title="Expo" width="32" height="32" />&nbsp;
+<img src="assets/icons/vue.png" alt="Vue" title="Vue" width="32" height="32" /></td>
 <td><strong>Frameworks &amp; routing</strong></td>
-<td width="9999"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="32" height="32" />&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/reactrouter/reactrouter-original.svg" alt="React Router" title="React Router" width="32" height="32" /></td>
+<td width="9999"><img src="assets/icons/nextjs.svg" alt="Next.js" title="Next.js" width="32" height="32" />&nbsp;
+<img src="assets/icons/react-router.svg" alt="React Router" title="React Router" width="32" height="32" /></td>
 </tr>
 <tr>
 <td><strong>State management</strong></td>
-<td width="9999"><img src="https://v22.effector.dev/ru/img/comet.png" alt="Effector" title="Effector" width="32" height="32" />&nbsp;
-<img src="https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.png" alt="Redux" title="Redux" width="32" height="32" />&nbsp;
-<img src="https://pinia.vuejs.org/logo.svg" alt="Pinia" title="Pinia" width="32" height="32" /></td>
+<td width="9999"><img src="assets/icons/effector.png" alt="Effector" title="Effector" width="32" height="32" />&nbsp;
+<img src="assets/icons/redux.png" alt="Redux" title="Redux" width="32" height="32" />&nbsp;
+<img src="assets/icons/pinia.svg" alt="Pinia" title="Pinia" width="32" height="32" /></td>
 <td><strong>Data &amp; utilities</strong></td>
-<td width="9999"><img src="https://cdn.simpleicons.org/lodash/3492FF" alt="Lodash" title="Lodash" width="32" height="32" />&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/axios/axios-plain.svg" alt="Axios" title="Axios" width="32" height="32" />&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/trpc/trpc-original.svg" alt="tRPC" title="tRPC" width="32" height="32" />&nbsp;
+<td width="9999"><img src="assets/icons/lodash.svg" alt="Lodash" title="Lodash" width="32" height="32" />&nbsp;
+<img src="assets/icons/axios.svg" alt="Axios" title="Axios" width="32" height="32" />&nbsp;
+<img src="assets/icons/trpc.svg" alt="tRPC" title="tRPC" width="32" height="32" />&nbsp;
 <img src="assets/icons/farfetched.svg" alt="Farfetched" title="Farfetched" width="32" height="32" />&nbsp;
 <a href="https://github.com/jquense/yup"><img src="assets/icons/yup.svg" alt="Yup" title="Yup" width="32" height="32" /></a>&nbsp;
 <a href="https://github.com/101arrowz/fflate"><img src="assets/icons/fflate.svg" alt="fflate" title="fflate" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td><strong>UI &amp; styling</strong></td>
-<td width="9999"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968358.png" alt="Sass" title="Sass" width="32" height="32" />&nbsp;
-<img src="https://v4.material-ui.com/static/logo.png" alt="Material UI" title="Material UI" width="32" height="32" />&nbsp;
-<img src="https://blog.kakaocdn.net/dn/l7CgW/btrsH9Iilqo/e2mFuvfWgz5QqepPJVHCaK/img.jpg" alt="Tailwind CSS" title="Tailwind CSS" width="32" height="32" /></td>
+<td width="9999"><img src="assets/icons/sass.png" alt="Sass" title="Sass" width="32" height="32" />&nbsp;
+<img src="assets/icons/material-ui.png" alt="Material UI" title="Material UI" width="32" height="32" />&nbsp;
+<img src="assets/icons/tailwind-css.jpg" alt="Tailwind CSS" title="Tailwind CSS" width="32" height="32" /></td>
 <td><strong>Maps &amp; geospatial</strong></td>
-<td width="9999"><img src="https://maplibre.org/img/maplibre-logos/maplibre-logo-square-dark-blue-bg.png" alt="MapLibre" title="MapLibre GL JS" width="32" height="32" />&nbsp;
+<td width="9999"><img src="assets/icons/maplibre.png" alt="MapLibre" title="MapLibre GL JS" width="32" height="32" />&nbsp;
 <a href="https://turfjs.org/"><img src="assets/icons/turf.svg" alt="Turf.js" title="Turf.js" width="32" height="32" /></a>&nbsp;
 <a href="https://terradraw.io/"><img src="assets/icons/terra-draw.png" alt="Terra Draw" title="Terra Draw" width="32" height="32" /></a>&nbsp;
 <a href="https://docs.protomaps.com/pmtiles/"><img src="assets/icons/pmtiles.png" alt="PMTiles" title="PMTiles" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td><strong>3D &amp; WebGL</strong></td>
-<td width="9999"><a href="https://threejs.org/"><img src="https://cdn.simpleicons.org/threedotjs/64748B" alt="Three.js" title="Three.js" width="32" height="32" /></a>&nbsp;
+<td width="9999"><a href="https://threejs.org/"><img src="assets/icons/threejs.svg" alt="Three.js" title="Three.js" width="32" height="32" /></a>&nbsp;
 <a href="https://r3f.docs.pmnd.rs/"><img src="assets/icons/react-three-fiber.png" alt="React Three Fiber" title="React Three Fiber" width="32" height="32" /></a>&nbsp;
 <a href="https://drei.docs.pmnd.rs/"><img src="assets/icons/drei.png" alt="Drei" title="Drei" width="32" height="32" /></a>&nbsp;
 <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API"><img src="assets/icons/webgl.svg" alt="WebGL" title="WebGL" width="32" height="32" /></a>&nbsp;
 <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/Tutorial/Adding_2D_content_to_a_WebGL_context"><img src="assets/icons/glsl.svg" alt="GLSL" title="GLSL" width="32" height="32" /></a>&nbsp;
 <a href="https://github.com/protectwise/troika/tree/main/packages/troika-three-text"><img src="assets/icons/troika-three-text.svg" alt="troika-three-text" title="troika-three-text" width="32" height="32" /></a></td>
 <td><strong>Data visualization</strong></td>
-<td width="9999"><a href="https://www.chartjs.org/"><img src="https://cdn.simpleicons.org/chartdotjs/FF6384" alt="Chart.js" title="Chart.js" width="32" height="32" /></a>&nbsp;
-<img src="https://cdn.simpleicons.org/konva/24B7D4" alt="Konva" title="Konva" width="32" height="32" /></td>
+<td width="9999"><a href="https://www.chartjs.org/"><img src="assets/icons/chartjs.svg" alt="Chart.js" title="Chart.js" width="32" height="32" /></a>&nbsp;
+<img src="assets/icons/konva.svg" alt="Konva" title="Konva" width="32" height="32" /></td>
 </tr>
 <tr>
 <td><strong>Tooling</strong></td>
-<td width="9999"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite" width="32" height="32" />&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/storybook/storybook-original.svg" alt="Storybook" title="Storybook" width="32" height="32" />&nbsp;
+<td width="9999"><img src="assets/icons/vite.svg" alt="Vite" title="Vite" width="32" height="32" />&nbsp;
+<img src="assets/icons/storybook.svg" alt="Storybook" title="Storybook" width="32" height="32" />&nbsp;
 <a href="https://github.com/unjs/jiti"><img src="assets/icons/jiti.svg" alt="jiti" title="jiti" width="32" height="32" /></a></td>
 <td><strong>UI &amp; motion</strong></td>
-<td width="9999"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/styledcomponents/styledcomponents-original.svg" alt="Styled Components" title="Styled Components" width="32" height="32" />&nbsp;
-<img src="https://cdn.simpleicons.org/gsap/0AE448" alt="GSAP" title="GSAP" width="32" height="32" />&nbsp;
+<td width="9999"><img src="assets/icons/styled-components.svg" alt="Styled Components" title="Styled Components" width="32" height="32" />&nbsp;
+<img src="assets/icons/gsap.svg" alt="GSAP" title="GSAP" width="32" height="32" />&nbsp;
 <img src="assets/icons/radix-ui.svg" alt="Radix UI" title="Radix UI" width="32" height="32" />&nbsp;
 <img src="assets/icons/framer.svg" alt="Framer Motion" title="Framer Motion" width="32" height="32" />&nbsp;
 <a href="https://motion.dev/docs/vue"><img src="assets/icons/motion-vue.png" alt="Motion for Vue" title="Motion for Vue" width="32" height="32" /></a>&nbsp;
@@ -182,27 +182,27 @@ I fine-tune models, prepare datasets, and optimize inference for local and cloud
 </tr>
 <tr>
 <td><strong>Server</strong></td>
-<td width="9999"><img src="https://cdn.iconscout.com/icon/free/png-256/node-js-1174925.png" alt="Node.js" title="Node.js" width="32" height="32" />&nbsp;
-<img src="https://img.icons8.com/nolan/512/express-js.png" alt="Express" title="Express" width="32" height="32" />&nbsp;
-<a href="https://www.djangoproject.com/"><img src="https://cdn.simpleicons.org/django/44B78B" alt="Django" title="Django" width="32" height="32" /></a>&nbsp;
-<a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="32" height="32" /></a>&nbsp;
-<a href="https://nginx.org/"><img src="https://cdn.simpleicons.org/nginx/009639" alt="NGINX" title="NGINX" width="32" height="32" /></a></td>
+<td width="9999"><img src="assets/icons/nodejs.png" alt="Node.js" title="Node.js" width="32" height="32" />&nbsp;
+<img src="assets/icons/express.png" alt="Express" title="Express" width="32" height="32" />&nbsp;
+<a href="https://www.djangoproject.com/"><img src="assets/icons/django.svg" alt="Django" title="Django" width="32" height="32" /></a>&nbsp;
+<a href="https://www.docker.com/"><img src="assets/icons/docker.svg" alt="Docker" title="Docker" width="32" height="32" /></a>&nbsp;
+<a href="https://nginx.org/"><img src="assets/icons/nginx.svg" alt="NGINX" title="NGINX" width="32" height="32" /></a></td>
 <td><strong>Build &amp; quality</strong></td>
-<td width="9999"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" title="Webpack" width="32" height="32" />&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/eslint/eslint-original.svg" alt="ESLint" title="ESLint" width="32" height="32" />&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cmake/cmake-original.svg" alt="CMake" title="CMake" width="32" height="32" /></td>
+<td width="9999"><img src="assets/icons/webpack.svg" alt="Webpack" title="Webpack" width="32" height="32" />&nbsp;
+<img src="assets/icons/eslint.svg" alt="ESLint" title="ESLint" width="32" height="32" />&nbsp;
+<img src="assets/icons/cmake.svg" alt="CMake" title="CMake" width="32" height="32" /></td>
 </tr>
 <tr>
 <td><strong>Testing</strong></td>
-<td width="9999"><a href="https://vitest.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitest/vitest-original.svg" alt="Vitest" title="Vitest" width="32" height="32" /></a>&nbsp;
-<a href="https://stryker-mutator.io/"><img src="https://raw.githubusercontent.com/stryker-mutator/stryker-js/master/stryker-80x80.png" alt="Stryker" title="Stryker" width="32" height="32" /></a>&nbsp;
+<td width="9999"><a href="https://vitest.dev/"><img src="assets/icons/vitest.svg" alt="Vitest" title="Vitest" width="32" height="32" /></a>&nbsp;
+<a href="https://stryker-mutator.io/"><img src="assets/icons/stryker.png" alt="Stryker" title="Stryker" width="32" height="32" /></a>&nbsp;
 <a href="https://testing-library.com/"><img src="assets/icons/testing-library.svg" alt="Testing Library" title="Testing Library" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/jsdom/jsdom"><img src="https://raw.githubusercontent.com/jsdom/jsdom/main/logo.svg" alt="jsdom" title="jsdom" width="32" height="32" /></a>&nbsp;
-<a href="https://playwright.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="32" height="32" /></a>&nbsp;
-<a href="https://fast-check.dev/"><img src="https://raw.githubusercontent.com/dubzzz/fast-check/main/website/static/img/favicon.ico" alt="fast-check" title="fast-check" width="32" height="32" /></a></td>
+<a href="https://github.com/jsdom/jsdom"><img src="assets/icons/jsdom.svg" alt="jsdom" title="jsdom" width="32" height="32" /></a>&nbsp;
+<a href="https://playwright.dev/"><img src="assets/icons/playwright.svg" alt="Playwright" title="Playwright" width="32" height="32" /></a>&nbsp;
+<a href="https://fast-check.dev/"><img src="assets/icons/fast-check.png" alt="fast-check" title="fast-check" width="32" height="32" /></a></td>
 <td><strong>Docs &amp; specs</strong></td>
-<td width="9999"><a href="https://vitepress.dev/"><img src="https://raw.githubusercontent.com/vuejs/vitepress/main/art/vitepress-logo-mini.svg" alt="VitePress" title="VitePress" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/Fission-AI/OpenSpec"><img src="https://raw.githubusercontent.com/Fission-AI/OpenSpec/main/website/public/docs/icon-512.png" alt="OpenSpec" title="OpenSpec" width="32" height="32" /></a></td>
+<td width="9999"><a href="https://vitepress.dev/"><img src="assets/icons/vitepress.svg" alt="VitePress" title="VitePress" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/Fission-AI/OpenSpec"><img src="assets/icons/openspec.png" alt="OpenSpec" title="OpenSpec" width="32" height="32" /></a></td>
 </tr>
 </tbody>
 </table>
@@ -213,23 +213,23 @@ I fine-tune models, prepare datasets, and optimize inference for local and cloud
 
 <!-- PRIVATE_LANGUAGE_STATS:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/biscet/biscet/master/assets/languages-dark.svg?v=96d6c61a24b1" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/biscet/biscet/master/assets/languages-light.svg?v=96d6c61a24b1" />
-  <img align="right" src="https://raw.githubusercontent.com/biscet/biscet/master/assets/languages-light.svg?v=96d6c61a24b1" alt="Most used languages, including private repositories" width="360" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=96d6c61a24b1" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg?v=96d6c61a24b1" />
+  <img align="right" src="assets/languages-light.svg?v=96d6c61a24b1" alt="Most used languages, including private repositories" width="360" />
 </picture>
 <!-- PRIVATE_LANGUAGE_STATS:END -->
 
 <p><strong>Connect with me</strong></p>
-<p><a href="mailto:befealmellow@gmail.com"><img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/gmail.svg" alt="Gmail" title="Gmail" width="32" height="32" /></a>&nbsp;
-<a href="https://vk.com/id607761386"><img src="https://cdn.simpleicons.org/vk/0077FF" alt="VK" title="VK" width="32" height="32" /></a>&nbsp;
-<a href="https://t.me/biscet16581"><img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/telegram.svg" alt="Telegram" title="Telegram" width="32" height="32" /></a>&nbsp;
-<a href="https://career.habr.com/biscet"><img src="https://career.habr.com/images/favicons/apple-touch-icon-120.png" alt="Habr Career" title="Habr Career" width="32" height="32" /></a>&nbsp;
-<a href="https://togliatti.hh.ru/resume/b27a8469ff09bddac80039ed1f5358466e6534"><img src="https://upload.wikimedia.org/wikipedia/commons/7/79/HeadHunter_logo.png" alt="HeadHunter" title="HeadHunter" width="32" height="32" /></a></p>
+<p><a href="mailto:befealmellow@gmail.com"><img src="assets/icons/gmail.svg" alt="Gmail" title="Gmail" width="32" height="32" /></a>&nbsp;
+<a href="https://vk.com/id607761386"><img src="assets/icons/vk.svg" alt="VK" title="VK" width="32" height="32" /></a>&nbsp;
+<a href="https://t.me/biscet16581"><img src="assets/icons/telegram.svg" alt="Telegram" title="Telegram" width="32" height="32" /></a>&nbsp;
+<a href="https://career.habr.com/biscet"><img src="assets/icons/habr-career.png" alt="Habr Career" title="Habr Career" width="32" height="32" /></a>&nbsp;
+<a href="https://togliatti.hh.ru/resume/b27a8469ff09bddac80039ed1f5358466e6534"><img src="assets/icons/headhunter.png" alt="HeadHunter" title="HeadHunter" width="32" height="32" /></a></p>
 <p><strong>My media</strong></p>
-<p><a href="https://www.pinterest.ru/biscet275"><img src="https://cdn-icons-png.flaticon.com/512/174/174863.png" alt="Pinterest" title="Pinterest" width="32" height="32" /></a>&nbsp;
-<a href="https://instagram.com/_blsrng"><img src="https://png.pngtree.com/png-vector/20221018/ourmid/pngtree-instagram-icon-png-image_6315974.png" alt="Instagram" title="Instagram" width="32" height="32" /></a>&nbsp;
-<a href="https://soundcloud.com/biscet"><img src="https://cdn-icons-png.flaticon.com/512/145/145809.png" alt="SoundCloud" title="SoundCloud" width="32" height="32" /></a>&nbsp;
-<a href="https://music.yandex.ru/users/biscet/playlists/3"><img src="https://raw.githubusercontent.com/feschukov/rhythmbox-plugin-yandex-music/master/yandex-music.svg" alt="Yandex Music" title="Yandex Music" width="32" height="32" /></a></p>
+<p><a href="https://www.pinterest.ru/biscet275"><img src="assets/icons/pinterest.png" alt="Pinterest" title="Pinterest" width="32" height="32" /></a>&nbsp;
+<a href="https://instagram.com/_blsrng"><img src="assets/icons/instagram.png" alt="Instagram" title="Instagram" width="32" height="32" /></a>&nbsp;
+<a href="https://soundcloud.com/biscet"><img src="assets/icons/soundcloud.png" alt="SoundCloud" title="SoundCloud" width="32" height="32" /></a>&nbsp;
+<a href="https://music.yandex.ru/users/biscet/playlists/3"><img src="assets/icons/yandex-music.svg" alt="Yandex Music" title="Yandex Music" width="32" height="32" /></a></p>
 
 <br clear="both" />
 
