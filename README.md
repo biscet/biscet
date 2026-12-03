@@ -77,7 +77,8 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 **[biscet on Hugging Face](https://huggingface.co/biscet)**
 
 <!-- HF_ALL_TIME_DOWNLOADS:START -->
-- **Models:** [GLM-5.3-Flash-34B-A17B](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B) (463 downloads) · [GLM-5.3-Flash-34B-A17B-Utility](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility) (0 downloads) · [Whittle-35B-A3B-DFlash2](https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2) (263 downloads) · [Whittle-35B-A3B-Vision](https://huggingface.co/biscet/Whittle-35B-A3B-Vision) (434 downloads).
+- **Experiments:** [GLM-5.3-Flash-34B-A17B](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B) (463 downloads) · [GLM-5.3-Flash-34B-A17B-Utility](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility) (0 downloads).
+- **Models:** [Whittle-35B-A3B-DFlash2](https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2) (263 downloads) · [Whittle-35B-A3B-Vision](https://huggingface.co/biscet/Whittle-35B-A3B-Vision) (434 downloads).
 - **Datasets:** [CodeThinker-DeepSeek-Agentic](https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic) (528 downloads) · [DFlash-Codex-TraceMix-Lite](https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite) (284 downloads) · [DFlash-DeepSeek-TraceMix](https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix) (906 downloads) · [PostPrune-Codex-TraceMix](https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix) (14 downloads) · [SonicRank-Codex-10K](https://huggingface.co/datasets/biscet/SonicRank-Codex-10K) (183 downloads).
 <!-- HF_ALL_TIME_DOWNLOADS:END -->
 

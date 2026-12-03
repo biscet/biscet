@@ -15,6 +15,10 @@ PROFILE_BLOCKS = (
 )
 TOTAL_START = "<!-- HF_TOTAL_DOWNLOADS:START -->"
 TOTAL_END = "<!-- HF_TOTAL_DOWNLOADS:END -->"
+EXPERIMENTAL_MODELS = {
+    "biscet/GLM-5.3-Flash-34B-A17B",
+    "biscet/GLM-5.3-Flash-34B-A17B-Utility",
+}
 
 
 def fetch_page(url: str) -> tuple[list[dict], str | None]:
@@ -79,22 +83,23 @@ def main() -> None:
     total_downloads = 0
 
     for owner, start, end in PROFILE_BLOCKS:
-        lines = []
+        groups = {"experiments": [], "models": [], "datasets": []}
         for kind in ("models", "datasets"):
             counts = fetch_downloads(owner, kind)
-            if not counts:
-                continue
-
             base_url = "https://huggingface.co" if kind == "models" else "https://huggingface.co/datasets"
-            links = []
+
             for repo_id, count in sorted(counts.items()):
                 name = repo_id.split("/", 1)[1]
-                links.append(linked_count(name, f"{base_url}/{repo_id}", count))
+                group = "experiments" if kind == "models" and repo_id in EXPERIMENTAL_MODELS else kind
+                groups[group].append(linked_count(name, f"{base_url}/{repo_id}", count))
                 print(f"{kind}/{repo_id}: {count:,} all-time downloads")
 
-            lines.append(f"- **{kind.title()}:** " + " · ".join(links) + ".")
             total_downloads += sum(counts.values())
 
+        lines = [
+            f"- **{group.title()}:** " + " · ".join(links) + "."
+            for group, links in groups.items() if links
+        ]
         updated = replace_stats_block(updated, start, end, lines)
 
     updated = replace_stats_block(updated, TOTAL_START, TOTAL_END, [
