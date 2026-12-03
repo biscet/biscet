@@ -77,9 +77,8 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 **[biscet on Hugging Face](https://huggingface.co/biscet)**
 
 <!-- HF_ALL_TIME_DOWNLOADS:START -->
-- **Experiments:** [GLM-5.3-Flash-34B-A17B](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B) (0 downloads) · [GLM-5.3-Flash-34B-A17B-Utility](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility) (0 downloads)
-- **Models:** [Whittle-35B-A3B-DFlash2](https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2) (259 downloads) · [Whittle-35B-A3B-Vision](https://huggingface.co/biscet/Whittle-35B-A3B-Vision) (432 downloads).
-- **Datasets:** [CodeThinker-DeepSeek-Agentic](https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic) (516 downloads) · [DFlash-Codex-TraceMix-Lite](https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite) (278 downloads) · [DFlash-DeepSeek-TraceMix](https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix) (893 downloads) · [SonicRank-Codex-10K](https://huggingface.co/datasets/biscet/SonicRank-Codex-10K) (173 downloads).
+- **Models:** [GLM-5.3-Flash-34B-A17B](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B) (0 downloads) · [GLM-5.3-Flash-34B-A17B-Utility](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility) (0 downloads) · [Whittle-35B-A3B-DFlash2](https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2) (259 downloads) · [Whittle-35B-A3B-Vision](https://huggingface.co/biscet/Whittle-35B-A3B-Vision) (432 downloads).
+- **Datasets:** [CodeThinker-DeepSeek-Agentic](https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic) (516 downloads) · [DFlash-Codex-TraceMix-Lite](https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite) (278 downloads) · [DFlash-DeepSeek-TraceMix](https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix) (893 downloads) · [PostPrune-Codex-TraceMix](https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix) (0 downloads) · [SonicRank-Codex-10K](https://huggingface.co/datasets/biscet/SonicRank-Codex-10K) (173 downloads).
 <!-- HF_ALL_TIME_DOWNLOADS:END -->
 
 ---
