@@ -77,8 +77,8 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 **[biscet on Hugging Face](https://huggingface.co/biscet)**
 
 <!-- HF_ALL_TIME_DOWNLOADS:START -->
-- **Models:** [GLM-5.3-Flash-34B-A17B](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B) (0 downloads) · [GLM-5.3-Flash-34B-A17B-Utility](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility) (0 downloads) · [Whittle-35B-A3B-DFlash2](https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2) (259 downloads) · [Whittle-35B-A3B-Vision](https://huggingface.co/biscet/Whittle-35B-A3B-Vision) (432 downloads).
-- **Datasets:** [CodeThinker-DeepSeek-Agentic](https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic) (516 downloads) · [DFlash-Codex-TraceMix-Lite](https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite) (278 downloads) · [DFlash-DeepSeek-TraceMix](https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix) (893 downloads) · [PostPrune-Codex-TraceMix](https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix) (0 downloads) · [SonicRank-Codex-10K](https://huggingface.co/datasets/biscet/SonicRank-Codex-10K) (173 downloads).
+- **Models:** [GLM-5.3-Flash-34B-A17B](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B) (463 downloads) · [GLM-5.3-Flash-34B-A17B-Utility](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility) (0 downloads) · [Whittle-35B-A3B-DFlash2](https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2) (263 downloads) · [Whittle-35B-A3B-Vision](https://huggingface.co/biscet/Whittle-35B-A3B-Vision) (434 downloads).
+- **Datasets:** [CodeThinker-DeepSeek-Agentic](https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic) (516 downloads) · [DFlash-Codex-TraceMix-Lite](https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite) (284 downloads) · [DFlash-DeepSeek-TraceMix](https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix) (906 downloads) · [PostPrune-Codex-TraceMix](https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix) (0 downloads) · [SonicRank-Codex-10K](https://huggingface.co/datasets/biscet/SonicRank-Codex-10K) (173 downloads).
 <!-- HF_ALL_TIME_DOWNLOADS:END -->
 
 ---
@@ -90,12 +90,12 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 [Hugging Face](https://huggingface.co/oboro-ai) · [GitHub organization](https://github.com/OboroAI)
 
 <!-- OBORO_ALL_TIME_DOWNLOADS:START -->
-- **Models:** [Oboro-Blink-1.0](https://huggingface.co/oboro-ai/Oboro-Blink-1.0) (424 downloads).
+- **Models:** [Oboro-Blink-1.0](https://huggingface.co/oboro-ai/Oboro-Blink-1.0) (790 downloads).
 - **Datasets:** [SBS-Music-Training](https://huggingface.co/datasets/oboro-ai/SBS-Music-Training) (0 downloads).
 <!-- OBORO_ALL_TIME_DOWNLOADS:END -->
 
 <!-- HF_TOTAL_DOWNLOADS:START -->
-**Total model & dataset downloads: 2,975 all-time** across [biscet](https://huggingface.co/biscet) and [Oboro AI](https://huggingface.co/oboro-ai).
+**Total model & dataset downloads: 3,829 all-time** across [biscet](https://huggingface.co/biscet) and [Oboro AI](https://huggingface.co/oboro-ai).
 <!-- HF_TOTAL_DOWNLOADS:END -->
 
 ---
