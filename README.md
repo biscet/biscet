@@ -214,6 +214,6 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 </picture>
 <!-- PRIVATE_LANGUAGE_STATS:END -->
 
-<p><a href="https://github.com/biscet"><img src="assets/icons/github.svg" alt="GitHub" title="GitHub" width="32" height="32" /></a> &nbsp; <a href="https://huggingface.co/biscet"><img src="assets/icons/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="32" height="32" /></a> &nbsp; <a href="mailto:befealmellow@gmail.com">Email</a></p>
+<p><a href="https://huggingface.co/biscet"><img src="assets/icons/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="32" height="32" /></a> &nbsp; <a href="mailto:befealmellow@gmail.com">Email</a></p>
 
 <br clear="both" />
