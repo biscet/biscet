@@ -217,30 +217,21 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <!-- PRIVATE_LANGUAGE_STATS:END -->
 
 <p><strong>Connect with me</strong></p>
-<p><a href="mailto:befealmellow@gmail.com"><img src="assets/icons/gmail.svg" alt="Gmail" title="Gmail" width="32" height="32" /></a>&nbsp;
-<a href="https://vk.com/id607761386"><img src="assets/icons/vk.svg" alt="VK" title="VK" width="32" height="32" /></a>&nbsp;
+<p><a href="https://github.com/biscet"><img src="assets/icons/github.svg" alt="GitHub" title="GitHub" width="32" height="32" /></a>&nbsp;
+<a href="https://huggingface.co/biscet"><img src="assets/icons/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="32" height="32" /></a>&emsp;
 <a href="https://t.me/biscet16581"><img src="assets/icons/telegram.svg" alt="Telegram" title="Telegram" width="32" height="32" /></a>&nbsp;
+<a href="https://vk.com/id607761386"><img src="assets/icons/vk.svg" alt="VK" title="VK" width="32" height="32" /></a>&nbsp;
+<a href="mailto:befealmellow@gmail.com"><img src="assets/icons/gmail.svg" alt="Email" title="Email" width="32" height="32" /></a>&emsp;
+<a href="https://togliatti.hh.ru/resume/b27a8469ff09bddac80039ed1f5358466e6534"><img src="assets/icons/headhunter.png" alt="hh.ru" title="hh.ru" width="32" height="32" /></a>&nbsp;
 <a href="https://career.habr.com/biscet"><img src="assets/icons/habr-career.png" alt="Habr Career" title="Habr Career" width="32" height="32" /></a>&nbsp;
-<a href="https://togliatti.hh.ru/resume/b27a8469ff09bddac80039ed1f5358466e6534"><img src="assets/icons/headhunter.png" alt="HeadHunter" title="HeadHunter" width="32" height="32" /></a></p>
-<p><strong>My media</strong></p>
-<p><a href="https://www.pinterest.ru/biscet275"><img src="assets/icons/pinterest.png" alt="Pinterest" title="Pinterest" width="32" height="32" /></a>&nbsp;
-<a href="https://instagram.com/_blsrng"><img src="assets/icons/instagram.png" alt="Instagram" title="Instagram" width="32" height="32" /></a>&nbsp;
-<a href="https://soundcloud.com/biscet"><img src="assets/icons/soundcloud.png" alt="SoundCloud" title="SoundCloud" width="32" height="32" /></a>&nbsp;
-<a href="https://music.yandex.ru/users/biscet/playlists/3"><img src="assets/icons/yandex-music.svg" alt="Yandex Music" title="Yandex Music" width="32" height="32" /></a></p>
+<a href="https://www.linkedin.com/in/egor-prokhorov-81a881261/"><img src="assets/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="32" height="32" /></a></p>
 
 <br clear="both" />
 
----
-
 [website]: https://biscet-prtfl.vercel.app/
 [vk]: https://vk.com/id607761386
-[pinterest]: https://www.pinterest.ru/biscet275
-[instagram]: https://instagram.com/_blsrng
 [upwork]: https://www.upwork.com/freelancers/~01b350467f78c03786
 [gmail]: mailto:befealmellow@gmail.com
 [telegram]: https://t.me/biscet16581
-[soundcloud]: https://soundcloud.com/biscet
 [habr]: https://career.habr.com/biscet
 [hhru]: https://togliatti.hh.ru/resume/b27a8469ff09bddac80039ed1f5358466e6534
-[yandex]:https://music.yandex.ru/users/biscet/playlists/3
-
