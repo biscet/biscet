@@ -45,13 +45,15 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 </tr>
 <tr>
 <td width="210"><strong>Music&nbsp;&amp;&nbsp;audio</strong></td>
-<td width="9999"><a href="https://github.com/ace-step/ACE-Step-DAW"><img src="assets/icons/ace-step-daw.png" alt="ACE-Step DAW" title="ACE-Step DAW" width="32" height="32" /></a></td>
+<td width="9999"><a href="https://github.com/ace-step/ACE-Step-DAW"><img src="assets/icons/ace-step-daw.png" alt="ACE-Step DAW" title="ACE-Step DAW" width="32" height="32" /></a>&nbsp;
+<a href="https://flowmusic.google/"><img src="assets/icons/google-flow-music.png" alt="Google Flow Music" title="Google Flow Music" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td width="210"><strong>Fine&#8209;tuning&nbsp;&amp;&nbsp;training</strong></td>
 <td width="9999"><a href="https://github.com/unslothai/unsloth"><img src="assets/icons/unsloth.svg" alt="Unsloth" title="Unsloth" width="32" height="32" /></a>&nbsp;
 <a href="https://github.com/hiyouga/LlamaFactory"><img src="assets/icons/llama-factory.png" alt="LLaMA-Factory" title="LLaMA-Factory" width="112" height="32" /></a>&nbsp;
-<a href="https://github.com/huggingface/transformers"><img src="assets/icons/transformers.svg" alt="Transformers" title="Transformers" width="32" height="32" /></a></td>
+<a href="https://github.com/huggingface/transformers"><img src="assets/icons/transformers.svg" alt="Transformers" title="Transformers" width="32" height="32" /></a>&nbsp;
+<a href="https://colab.research.google.com/"><img src="assets/icons/google-colab.png" alt="Google Colab" title="Google Colab" width="32" height="32" /></a></td>
 </tr>
 </tbody>
 </table>

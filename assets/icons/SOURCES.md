@@ -9,6 +9,7 @@ Original artwork used for the locally cached README images. Upstream license not
 - **feschukov/rhythmbox-plugin-yandex-music** — [Yandex Music](https://raw.githubusercontent.com/feschukov/rhythmbox-plugin-yandex-music/master/yandex-music.svg)
 - **Fission-AI/OpenSpec** — [OpenSpec](https://raw.githubusercontent.com/Fission-AI/OpenSpec/main/website/public/docs/icon-512.png)
 - **Flaticon** — [TypeScript](https://cdn-icons-png.flaticon.com/512/5968/5968381.png), [Sass](https://cdn-icons-png.flaticon.com/512/5968/5968358.png), [Pinterest](https://cdn-icons-png.flaticon.com/512/174/174863.png), [SoundCloud](https://cdn-icons-png.flaticon.com/512/145/145809.png)
+- **Google** — [Google Colab](https://colab.research.google.com/img/colab_favicon_256px.png), [Google Flow Music](https://www.flowmusic.app/icon-192.png)
 - **Habr Career** — [Habr Career](https://career.habr.com/images/favicons/apple-touch-icon-120.png)
 - **hiyouga/LlamaFactory** — [LLaMA-Factory](https://raw.githubusercontent.com/hiyouga/LlamaFactory/main/assets/logo.png)
 - **homarr-labs/dashboard-icons** — [Gmail](https://raw.githubusercontent.com/homarr-labs/dashboard-icons/8c880e6881703a650c0d40e2477c8f312d2951b3/svg/gmail.svg), [Telegram](https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/telegram.svg)
