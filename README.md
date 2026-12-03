@@ -68,30 +68,28 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 ### AI projects, models & datasets
 
-**[Model Improvement Lab](https://github.com/biscet/Model-Improvement-Lab)** is a local research toolkit for pretrained inference, fine-tuning, and Hugging Face packaging of vision, speech, music, and draft models. It also supports DFlash2 (D-PACE) and EAGLE-3 speculative decoding, GGUF feature capture, and draft benchmarking.\
-**[ML Docs](https://github.com/biscet/ML-Docs)**: bilingual notes on LLM training, speculative decoding, and experiments.
+- **[Model Improvement Lab](https://github.com/biscet/Model-Improvement-Lab)** trains and evaluates music retrieval models, multimodal adapters, and LLM draft models.
+- **[ThunderLLM](https://github.com/biscet/ThunderLLM)** runs GGUF models on Volta and mixed NVIDIA GPUs through a llama.cpp-based CLI and OpenAI-compatible server.
+- **[ML Docs](https://github.com/biscet/ML-Docs)** covers LLM training, GPU inference, and music retrieval in English and Russian.
 
 <br>
 
-**Personal profile**
-
-[My Hugging Face profile](https://huggingface.co/biscet)
+**[biscet on Hugging Face](https://huggingface.co/biscet)**
 
 <!-- HF_ALL_TIME_DOWNLOADS:START -->
-- **Models:** [Whittle-35B-A3B-DFlash2](https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2) (259 downloads) · [Whittle-35B-A3B-Vision](https://huggingface.co/biscet/Whittle-35B-A3B-Vision) (432 downloads).
-- **Datasets:** [DFlash-DeepSeek-TraceMix](https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix) (893 downloads) · [DFlash-Codex-TraceMix-Lite](https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite) (278 downloads) · [SonicRank-Codex-10K](https://huggingface.co/datasets/biscet/SonicRank-Codex-10K) (173 downloads) · [CodeThinker-DeepSeek-Agentic](https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic) (516 downloads).
+- **Models:** [GLM-5.3-Flash-34B-A17B](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B) (0 downloads) · [GLM-5.3-Flash-34B-A17B-Utility](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility) (0 downloads) · [Whittle-35B-A3B-DFlash2](https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2) (259 downloads) · [Whittle-35B-A3B-Vision](https://huggingface.co/biscet/Whittle-35B-A3B-Vision) (432 downloads).
+- **Datasets:** [CodeThinker-DeepSeek-Agentic](https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic) (516 downloads) · [DFlash-Codex-TraceMix-Lite](https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite) (278 downloads) · [DFlash-DeepSeek-TraceMix](https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix) (893 downloads) · [SonicRank-Codex-10K](https://huggingface.co/datasets/biscet/SonicRank-Codex-10K) (173 downloads).
 <!-- HF_ALL_TIME_DOWNLOADS:END -->
 
 ---
 
-**Oboro AI** — Local models, fine-tuning, and inference experiments. **Oboro Flash** is in development.
-
-**[OboroLabs](https://github.com/OboroAI/OboroLabs)** runs reproducible benchmarks for model latency and output quality.
+**Oboro AI** develops and optimizes models for local use. **[OboroLabs](https://github.com/OboroAI/OboroLabs)** benchmarks LLM inference, music retrieval, and ComfyUI image generation.
 
 [Hugging Face](https://huggingface.co/oboro-ai) · [GitHub organization](https://github.com/OboroAI)
 
 <!-- OBORO_ALL_TIME_DOWNLOADS:START -->
-- **Model:** [Oboro-Blink-1.0](https://huggingface.co/oboro-ai/Oboro-Blink-1.0) (424 downloads).
+- **Models:** [Oboro-Blink-1.0](https://huggingface.co/oboro-ai/Oboro-Blink-1.0) (424 downloads).
+- **Datasets:** [SBS-Music-Training](https://huggingface.co/datasets/oboro-ai/SBS-Music-Training) (0 downloads).
 <!-- OBORO_ALL_TIME_DOWNLOADS:END -->
 
 <!-- HF_TOTAL_DOWNLOADS:START -->

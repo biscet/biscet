@@ -2,54 +2,56 @@
 """Update all-time Hugging Face download counts in the GitHub profile README."""
 
 import json
+import re
 import time
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-START = "<!-- HF_ALL_TIME_DOWNLOADS:START -->"
-END = "<!-- HF_ALL_TIME_DOWNLOADS:END -->"
-OBORO_START = "<!-- OBORO_ALL_TIME_DOWNLOADS:START -->"
-OBORO_END = "<!-- OBORO_ALL_TIME_DOWNLOADS:END -->"
+PROFILE_BLOCKS = (
+    ("biscet", "<!-- HF_ALL_TIME_DOWNLOADS:START -->", "<!-- HF_ALL_TIME_DOWNLOADS:END -->"),
+    ("oboro-ai", "<!-- OBORO_ALL_TIME_DOWNLOADS:START -->", "<!-- OBORO_ALL_TIME_DOWNLOADS:END -->"),
+)
 TOTAL_START = "<!-- HF_TOTAL_DOWNLOADS:START -->"
 TOTAL_END = "<!-- HF_TOTAL_DOWNLOADS:END -->"
 
-MODELS = (
-    ("Whittle-35B-A3B-DFlash2", "https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2"),
-    ("Whittle-35B-A3B-Vision", "https://huggingface.co/biscet/Whittle-35B-A3B-Vision"),
-)
-OBORO_MODEL = ("Oboro-Blink-1.0", "https://huggingface.co/oboro-ai/Oboro-Blink-1.0")
-DATASETS = (
-    ("DFlash-DeepSeek-TraceMix", "https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix"),
-    ("DFlash-Codex-TraceMix-Lite", "https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite"),
-    ("SonicRank-Codex-10K", "https://huggingface.co/datasets/biscet/SonicRank-Codex-10K"),
-    ("CodeThinker-DeepSeek-Agentic", "https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic"),
-)
 
-
-def fetch_all_time_downloads(kind: str, name: str, owner: str = "biscet") -> int:
-    query = urlencode({"expand[]": "downloadsAllTime"})
-    url = f"https://huggingface.co/api/{kind}/{owner}/{name}?{query}"
+def fetch_page(url: str) -> tuple[list[dict], str | None]:
+    """Fetch one public Hub API page and its next-page URL."""
     request = Request(url, headers={
         "Accept": "application/json",
         "User-Agent": "biscet-github-readme-stats/1.0",
     })
-
     for attempt in range(3):
         try:
             with urlopen(request, timeout=20) as response:
-                payload = json.load(response)
-            total = payload.get("downloadsAllTime")
-            if type(total) is not int or total < 0:
-                raise ValueError(f"Missing/invalid downloadsAllTime for {kind}/{owner}/{name}: {payload}")
-            return total
+                next_page = re.search(r'<([^>]+)>;\s*rel="next"', response.headers.get("Link", ""))
+                return json.load(response), next_page[1] if next_page else None
         except (HTTPError, URLError, TimeoutError):
             if attempt == 2:
                 raise
             time.sleep(2 ** attempt)
 
-    raise RuntimeError(f"Unable to retrieve downloads for {kind}/{name}")
+    raise RuntimeError(f"Unable to retrieve {url}")
+
+
+def fetch_downloads(owner: str, kind: str) -> dict[str, int]:
+    """Collect all-time downloads by repository ID across all catalog pages."""
+    query = urlencode({"author": owner, "expand": "downloadsAllTime", "limit": 100})
+    url = f"https://huggingface.co/api/{kind}?{query}"
+    counts = {}
+
+    while url:
+        repositories, url = fetch_page(url)
+        for repo in repositories:
+            repo_id = repo["id"]
+            count = repo.get("downloadsAllTime")
+            if type(count) is not int or count < 0:
+                raise ValueError(f"Missing or invalid downloadsAllTime for {repo_id}")
+            counts[repo_id] = count
+
+    return counts
 
 
 def linked_count(name: str, url: str, total: int) -> str:
@@ -73,35 +75,28 @@ def replace_stats_block(readme: str, start: str, end: str, lines: list[str]) -> 
 def main() -> None:
     readme = Path("README.md")
     original = readme.read_text(encoding="utf-8")
+    updated = original
+    total_downloads = 0
 
-    model_counts = [
-        fetch_all_time_downloads("models", name)
-        for name, _ in MODELS
-    ]
-    dataset_counts = [
-        fetch_all_time_downloads("datasets", name)
-        for name, _ in DATASETS
-    ]
-    oboro_count = fetch_all_time_downloads("models", OBORO_MODEL[0], owner="oboro-ai")
-    total_downloads = sum(model_counts) + sum(dataset_counts) + oboro_count
+    for owner, start, end in PROFILE_BLOCKS:
+        lines = []
+        for kind in ("models", "datasets"):
+            counts = fetch_downloads(owner, kind)
+            if not counts:
+                continue
 
-    updated = replace_stats_block(original, START, END, [
-        "- **Models:** "
-        + " · ".join(
-            linked_count(name, url, count)
-            for (name, url), count in zip(MODELS, model_counts)
-        )
-        + ".",
-        "- **Datasets:** "
-        + " · ".join(
-            linked_count(name, url, count)
-            for (name, url), count in zip(DATASETS, dataset_counts)
-        )
-        + ".",
-    ])
-    updated = replace_stats_block(updated, OBORO_START, OBORO_END, [
-        f"- **Model:** {linked_count(*OBORO_MODEL, oboro_count)}.",
-    ])
+            base_url = "https://huggingface.co" if kind == "models" else "https://huggingface.co/datasets"
+            links = []
+            for repo_id, count in sorted(counts.items()):
+                name = repo_id.split("/", 1)[1]
+                links.append(linked_count(name, f"{base_url}/{repo_id}", count))
+                print(f"{kind}/{repo_id}: {count:,} all-time downloads")
+
+            lines.append(f"- **{kind.title()}:** " + " · ".join(links) + ".")
+            total_downloads += sum(counts.values())
+
+        updated = replace_stats_block(updated, start, end, lines)
+
     updated = replace_stats_block(updated, TOTAL_START, TOTAL_END, [
         (
             f"**Total model & dataset downloads: {total_downloads:,} all-time** "
@@ -116,14 +111,8 @@ def main() -> None:
     else:
         print("README download statistics unchanged")
 
-    for (name, _), count in zip(MODELS, model_counts):
-        print(f"{name}: {count:,} all-time downloads")
-    for (name, _), count in zip(DATASETS, dataset_counts):
-        print(f"{name}: {count:,} all-time downloads")
-    print(f"{OBORO_MODEL[0]}: {oboro_count:,} all-time downloads")
     print(f"Total models & datasets: {total_downloads:,} all-time downloads")
 
 
 if __name__ == "__main__":
     main()
-
