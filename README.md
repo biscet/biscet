@@ -6,6 +6,8 @@ I build web and mobile apps, from the UI to the backend. I also build desktop ap
 
 I prepare datasets, fine-tune language models, and optimize inference with llama.cpp so models run faster and use less memory. I publish my models and datasets on Hugging Face.
 
+---
+
 <br>
 
 ## Local & Cloud AI tooling
@@ -56,7 +58,7 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 <br>
 
-**Model runtime & optimization:** llama.cpp (CUDA/Volta), GGUF K-quants, LoRA adapters, Flash Attention, KV-cache tuning, multi-GPU tensor placement, speculative decoding (DFlash2, EAGLE-3, MTP), and inference benchmarking (prefill, decode, VRAM).
+**Model runtime & optimization:** llama.cpp (CUDA/Volta), GGUF K-quants, LoRA adapters, Flash Attention, KV-cache tuning, multi-GPU tensor placement, speculative decoding, and inference benchmarking.
 
 **Additional tooling:** BitFrost, LiteLLM
 
