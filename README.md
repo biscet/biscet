@@ -91,7 +91,7 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 [Hugging Face](https://huggingface.co/oboro-ai) · [GitHub organization](https://github.com/OboroAI)
 
 <!-- OBORO_ALL_TIME_DOWNLOADS:START -->
-- **Models:** [Oboro-Blink-1.0](https://huggingface.co/oboro-ai/Oboro-Blink-1.0) (790 downloads).
+- **Models:** [Oboro-Blink-1.0](https://huggingface.co/oboro-ai/Oboro-Blink-1.0) (790 downloads) · [Oboro-MERT-V1-Expansion](https://huggingface.co/oboro-ai/Oboro-MERT-V1-Expansion) (0 downloads).
 - **Datasets:** [SBS-Music-Training](https://huggingface.co/datasets/oboro-ai/SBS-Music-Training) (59 downloads).
 <!-- OBORO_ALL_TIME_DOWNLOADS:END -->
 
