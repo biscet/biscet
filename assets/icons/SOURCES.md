@@ -50,7 +50,7 @@ The Vane icon is the 256 × 256 image from its original ICO file, saved as a PNG
 - [Material for MkDocs](https://raw.githubusercontent.com/squidfunk/mkdocs-material/master/docs/assets/favicon.png)
 - [MLX](https://raw.githubusercontent.com/ml-explore/mlx/main/docs/logo/mlx_logo.svg) · [dark variant](https://raw.githubusercontent.com/ml-explore/mlx/main/docs/logo/mlx_logo_dark.svg)
 - [MongoDB](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg)
-- [Navidrome](https://raw.githubusercontent.com/biscet/Navidrome/main/ui/public/apple-touch-icon-180x180.png)
+- [Navidrome Studio](https://raw.githubusercontent.com/biscet/Navidrome/main/media/navidrome.svg)
 - [NVIDIA CUDA](https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/nvidia-color.svg)
 - [Open Interpreter](https://www.openinterpreter.com/icon.svg)
 - [PostgreSQL](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)
@@ -58,7 +58,7 @@ The Vane icon is the 256 × 256 image from its original ICO file, saved as a PNG
 - [Rust](https://cdn.simpleicons.org/rust/B05C3B)
 - [SQLite](https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg)
 - [Svelte](https://raw.githubusercontent.com/devicons/devicon/master/icons/svelte/svelte-original.svg)
-- [TandemLLM](https://raw.githubusercontent.com/TandemLLM/TandemEngine/main/docs/media/logo.svg)
+- [ThunderLLM](https://raw.githubusercontent.com/biscet/ThunderLLM/runtime/media/thunderllm.svg)
 - [Whisper (Lucide audio-lines)](https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/audio-lines.svg)
 
-faster-whisper uses the SYSTRAN organization avatar. The llama.cpp mark uses a mid-tone fill for light and dark backgrounds.
+faster-whisper uses the SYSTRAN organization avatar. The Navidrome Studio waveform and ThunderLLM lightning bolt come from their project banners. The llama.cpp mark uses a mid-tone fill for light and dark backgrounds.
