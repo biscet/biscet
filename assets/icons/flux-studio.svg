@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-labelledby="name">
+  <title id="name">FLUX Studio</title>
+  <style>
+    :root { color: #202124; }
+    @media (prefers-color-scheme: dark) { :root { color: #f0efec; } }
+    #reverse:target ~ path { color: #f0efec; }
+  </style>
+  <view id="reverse" viewBox="0 0 32 32"/>
+  <path id="flux-mark" fill="currentColor" d="M2 2h28v6h-6c-8 0-8 10-16 10H2z M2 24h6c8 0 8-10 16-10h6v16H2z"/>
+</svg>

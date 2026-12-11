@@ -32,3 +32,34 @@ Original artwork used for the locally cached README images. Upstream license not
 - **Wikimedia Commons** — [Vue](https://upload.wikimedia.org/wikipedia/commons/f/f1/Vue.png), [HeadHunter](https://upload.wikimedia.org/wikipedia/commons/7/79/HeadHunter_logo.png)
 
 The Vane icon is the 256 × 256 image from its original ICO file, saved as a PNG.
+
+## Additional tooling and technology icons
+
+- [Bifrost](https://raw.githubusercontent.com/maximhq/bifrost/dev/docs/favicon.png)
+- [C](https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg)
+- [CSS3](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg)
+- [CuaDriver](https://raw.githubusercontent.com/trycua/cua/main/docs/public/favicon.png)
+- [faster-whisper (SYSTRAN)](https://avatars.githubusercontent.com/u/1520500?s=128&v=4)
+- [FFmpeg](https://cdn.simpleicons.org/ffmpeg/479B36)
+- [FLUX Studio](https://raw.githubusercontent.com/biscet/FluxStudio/main/public/icon.svg)
+- [Go](https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg)
+- [HTML5](https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg)
+- [librosa](https://raw.githubusercontent.com/librosa/librosa/main/docs/img/librosa_logo_text.svg)
+- [LiteLLM](https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/logo_monogram.png) · [dark variant](https://raw.githubusercontent.com/BerriAI/litellm/main/litellm/proxy/logo_monogram_dark.png)
+- [llama.cpp](https://raw.githubusercontent.com/ggml-org/llama.cpp/master/ui/lib/ui/static/favicon.svg)
+- [Material for MkDocs](https://raw.githubusercontent.com/squidfunk/mkdocs-material/master/docs/assets/favicon.png)
+- [MLX](https://raw.githubusercontent.com/ml-explore/mlx/main/docs/logo/mlx_logo.svg) · [dark variant](https://raw.githubusercontent.com/ml-explore/mlx/main/docs/logo/mlx_logo_dark.svg)
+- [MongoDB](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg)
+- [Navidrome](https://raw.githubusercontent.com/biscet/Navidrome/main/ui/public/apple-touch-icon-180x180.png)
+- [NVIDIA CUDA](https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/nvidia-color.svg)
+- [Open Interpreter](https://www.openinterpreter.com/icon.svg)
+- [PostgreSQL](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)
+- [Qwen Desktop](https://raw.githubusercontent.com/QwenLM/qwen-code/main/packages/desktop/src-tauri/icons/128x128.png)
+- [Redis](https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg)
+- [Rust](https://cdn.simpleicons.org/rust/B05C3B)
+- [SQLite](https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg)
+- [Svelte](https://raw.githubusercontent.com/devicons/devicon/master/icons/svelte/svelte-original.svg)
+- [TandemLLM](https://raw.githubusercontent.com/TandemLLM/TandemEngine/main/docs/media/logo.svg)
+- [ThunderLLM](https://raw.githubusercontent.com/biscet/ThunderLLM/runtime/media/thunderllm.svg)
+
+Whisper uses the OpenAI mark and faster-whisper uses the SYSTRAN organization avatar. The ThunderLLM icon uses the lightning bolt from the project banner. The llama.cpp mark uses a mid-tone fill for light and dark backgrounds.
