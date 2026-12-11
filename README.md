@@ -320,6 +320,8 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 </picture>
 <!-- PRIVATE_LANGUAGE_STATS:END -->
 
-<p><a href="mailto:befealmellow@gmail.com"><img src="assets/icons/gmail.svg" alt="" width="24" height="24" hspace="6" align="absmiddle" />GMAIL</a></p>
+<p>
+  <a href="mailto:befealmellow@gmail.com"><img src="assets/contacts/gmail.svg" alt="GMAIL" width="224" height="44" align="top" /></a>
+</p>
 
 <br clear="both" />
