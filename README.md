@@ -10,8 +10,14 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 <table width="100%">
 <tr>
-<td width="5000" valign="top"><strong><a href="https://github.com/users/biscet/projects/2"><img src="assets/icons/project-table.svg" alt="" width="16" height="16" align="absmiddle" /> Self-Hosted Apps</a></strong><br>Apps I host myself.</td>
-<td width="5000" valign="top"><strong><a href="https://github.com/users/biscet/projects/1"><img src="assets/icons/project-table.svg" alt="" width="16" height="16" align="absmiddle" /> AI &amp; ML</a></strong><br>My experiments with local AI models.</td>
+<td width="5000" height="88" valign="middle">
+  <p><strong><a href="https://github.com/users/biscet/projects/2"><img src="assets/icons/project-table.svg" alt="" width="16" height="16" align="absmiddle" />&ensp;Self-Hosted Apps</a></strong></p>
+  <p>Apps I host myself.</p>
+</td>
+<td width="5000" height="88" valign="middle">
+  <p><strong><a href="https://github.com/users/biscet/projects/1"><img src="assets/icons/project-table.svg" alt="" width="16" height="16" align="absmiddle" />&ensp;AI &amp; ML</a></strong></p>
+  <p>My experiments with local AI models.</p>
+</td>
 </tr>
 </table>
 
