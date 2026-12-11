@@ -68,7 +68,7 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 - **[Model Improvement Lab](https://github.com/biscet/Model-Improvement-Lab)** trains and evaluates music retrieval models, multimodal adapters, and LLM draft models.
 - **[ThunderLLM](https://github.com/biscet/ThunderLLM)** runs GGUF models on Volta and mixed NVIDIA GPUs through a llama.cpp-based CLI and OpenAI-compatible server.
-- **[ML Docs](https://github.com/biscet/ML-Docs)** covers LLM training, GPU inference, and music retrieval in English and Russian.
+- **[LM Docs](https://github.com/biscet/LM-Docs)** covers LLM training, GPU inference, and music retrieval in English and Russian.
 
 <br>
 
