@@ -37,16 +37,18 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <tr>
 <td width="210"><strong>Search&nbsp;&amp;&nbsp;chat</strong></td>
 <td width="9999"><a href="https://github.com/ItzCrazyKns/Vane"><img src="assets/icons/vane.png" alt="Vane" title="Vane" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/LibreChat-AI/LibreChat"><img src="assets/icons/librechat.svg" alt="LibreChat" title="LibreChat" width="32" height="32" /></a></td>
+<a href="https://github.com/biscet/LibreChat"><img src="assets/icons/librechat.svg" alt="LibreChat" title="LibreChat" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td width="210"><strong>Images&nbsp;&amp;&nbsp;workflows</strong></td>
-<td width="9999"><a href="https://github.com/Comfy-Org/ComfyUI"><img src="assets/icons/comfyui.svg" alt="ComfyUI" title="ComfyUI" width="32" height="32" /></a></td>
+<td width="9999"><a href="https://github.com/Comfy-Org/ComfyUI"><img src="assets/icons/comfyui.svg" alt="ComfyUI" title="ComfyUI" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/biscet/FluxStudio"><img src="assets/icons/flux-studio.svg" alt="FLUX Studio" title="FLUX Studio" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td width="210"><strong>Music&nbsp;&amp;&nbsp;audio</strong></td>
 <td width="9999"><a href="https://github.com/ace-step/ACE-Step-DAW"><img src="assets/icons/ace-step-daw.png" alt="ACE-Step DAW" title="ACE-Step DAW" width="32" height="32" /></a>&nbsp;
-<a href="https://flowmusic.google/"><img src="assets/icons/google-flow-music.png" alt="Google Flow Music" title="Google Flow Music" width="32" height="32" /></a></td>
+<a href="https://flowmusic.google/"><img src="assets/icons/google-flow-music.png" alt="Google Flow Music" title="Google Flow Music" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/biscet/Navidrome"><img src="assets/icons/navidrome.png" alt="Navidrome" title="Navidrome" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td width="210"><strong>Fine&#8209;tuning&nbsp;&amp;&nbsp;training</strong></td>
@@ -55,46 +57,77 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <a href="https://github.com/huggingface/transformers"><img src="assets/icons/transformers.svg" alt="Transformers" title="Transformers" width="32" height="32" /></a>&nbsp;
 <a href="https://colab.research.google.com/"><img src="assets/icons/google-colab.png" alt="Google Colab" title="Google Colab" width="32" height="32" /></a></td>
 </tr>
+<tr>
+<td width="210"><strong>Speech recognition</strong></td>
+<td width="9999"><a href="https://github.com/openai/whisper"><img src="assets/icons/chatgpt.webp" alt="OpenAI Whisper" title="OpenAI Whisper" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/SYSTRAN/faster-whisper"><img src="assets/icons/faster-whisper.png" alt="faster-whisper" title="faster-whisper" width="32" height="32" /></a></td>
+</tr>
+<tr>
+<td width="210"><strong>Computer use</strong></td>
+<td width="9999"><a href="https://github.com/QwenLM/qwen-code/tree/main/packages/desktop"><img src="assets/icons/qwen-desktop.png" alt="Qwen Desktop" title="Qwen Desktop" width="32" height="32" /></a>&nbsp;
+<a href="https://cua.ai/docs/cua-driver/quickstart"><img src="assets/icons/cua-driver.png" alt="CuaDriver" title="CuaDriver" width="32" height="32" /></a>&nbsp;
+<a href="https://www.openinterpreter.com/"><img src="assets/icons/open-interpreter.svg" alt="Open Interpreter" title="Open Interpreter" width="32" height="32" /></a></td>
+</tr>
+<tr>
+<td width="210"><strong>Local inference</strong></td>
+<td width="9999"><a href="https://github.com/biscet/ThunderLLM"><img src="assets/icons/thunderllm.svg" alt="ThunderLLM" title="ThunderLLM" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/TandemLLM/TandemEngine"><img src="assets/icons/tandemllm.svg" alt="TandemLLM" title="TandemLLM" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/ml-explore/mlx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mlx-dark.svg" /><img src="assets/icons/mlx.svg" alt="MLX" title="MLX" width="80" height="26" /></picture></a></td>
+</tr>
+<tr>
+<td width="210"><strong>LLM gateways</strong></td>
+<td width="9999"><a href="https://github.com/maximhq/bifrost"><img src="assets/icons/bifrost.png" alt="Bifrost" title="Bifrost" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/BerriAI/litellm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/litellm-dark.png" /><img src="assets/icons/litellm.png" alt="LiteLLM" title="LiteLLM" width="32" height="32" /></picture></a></td>
+</tr>
 </tbody>
 </table>
-
-<br>
-
-**Additional tooling:** BitFrost, LiteLLM
 
 ---
 
 ### AI projects, models & datasets
 
-- **[Model Improvement Lab](https://github.com/biscet/Model-Improvement-Lab)** trains and evaluates music retrieval models, multimodal adapters, and LLM draft models.
-- **[ThunderLLM](https://github.com/biscet/ThunderLLM)** runs GGUF models on Volta and mixed NVIDIA GPUs through a llama.cpp-based CLI and OpenAI-compatible server.
-- **[LM Docs](https://github.com/biscet/LM-Docs)** covers LLM training, GPU inference, and music retrieval in English and Russian.
+| Project | What it does |
+| --- | --- |
+| [ThunderLLM](https://github.com/biscet/ThunderLLM) | Serves GGUF models on Volta and mixed NVIDIA GPUs with a llama.cpp-based CLI and an OpenAI-compatible API. |
+| [LibreChat](https://github.com/biscet/LibreChat) | Chat interface for local LLMs with KV cache reuse, reasoning controls, context budgeting and MCP web search. |
+| [Navidrome](https://github.com/biscet/Navidrome) | Self-hosted music server with local AI music discovery and cross-device playback. |
+| [FLUX Studio](https://github.com/biscet/FluxStudio) | ComfyUI interface for image generation, masked photo editing and video generation. |
+| [Model Improvement Lab](https://github.com/biscet/ImprovementLab) | Trains and evaluates music retrieval models, multimodal adapters and LLM drafts. |
+| [LM Docs](https://github.com/biscet/LM-Docs) | English and Russian guides to LLM training, GPU inference and music retrieval. |
+| [OboroLabs](https://github.com/OboroAI/OboroLabs) | Benchmarks LLM inference, music retrieval and ComfyUI image generation for [Oboro AI](https://github.com/OboroAI), which develops and optimizes models for local use. |
 
-<br>
-
-**[biscet on Hugging Face](https://huggingface.co/biscet)**
+#### [biscet on Hugging Face](https://huggingface.co/biscet)
 
 <!-- HF_ALL_TIME_DOWNLOADS:START -->
-- **Experiments:** [GLM-5.3-Flash-34B-A17B](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B) (1,193 downloads) · [GLM-5.3-Flash-34B-A17B-Utility](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility) (16 downloads).
-- **Models:** [Whittle-35B-A3B-DFlash2](https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2) (331 downloads) · [Whittle-35B-A3B-Vision](https://huggingface.co/biscet/Whittle-35B-A3B-Vision) (537 downloads).
-- **Datasets:** [CodeThinker-DeepSeek-Agentic](https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic) (882 downloads) · [DFlash-Codex-TraceMix-Lite](https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite) (348 downloads) · [DFlash-DeepSeek-TraceMix](https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix) (1,053 downloads) · [PostPrune-Codex-TraceMix](https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix) (103 downloads) · [SonicRank-Codex-10K](https://huggingface.co/datasets/biscet/SonicRank-Codex-10K) (254 downloads).
+
+| Type | Repository | All-time downloads |
+| --- | --- | ---: |
+| Experiment | [GLM-5.3-Flash-34B-A17B](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B) | 1,193 |
+| Experiment | [GLM-5.3-Flash-34B-A17B-Utility](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility) | 16 |
+| Model | [Whittle-35B-A3B-DFlash2](https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2) | 331 |
+| Model | [Whittle-35B-A3B-Vision](https://huggingface.co/biscet/Whittle-35B-A3B-Vision) | 537 |
+| Dataset | [CodeThinker-DeepSeek-Agentic](https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic) | 882 |
+| Dataset | [DFlash-Codex-TraceMix-Lite](https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite) | 348 |
+| Dataset | [DFlash-DeepSeek-TraceMix](https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix) | 1,053 |
+| Dataset | [PostPrune-Codex-TraceMix](https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix) | 103 |
+| Dataset | [SonicRank-Codex-10K](https://huggingface.co/datasets/biscet/SonicRank-Codex-10K) | 254 |
+
 <!-- HF_ALL_TIME_DOWNLOADS:END -->
 
----
-
-**Oboro AI** develops and optimizes models for local use. 
-
-**[OboroLabs](https://github.com/OboroAI/OboroLabs)** benchmarks LLM inference, music retrieval, and ComfyUI image generation.
-
-[Hugging Face](https://huggingface.co/oboro-ai) · [GitHub organization](https://github.com/OboroAI)
+#### [Oboro AI on Hugging Face](https://huggingface.co/oboro-ai)
 
 <!-- OBORO_ALL_TIME_DOWNLOADS:START -->
-- **Models:** [Oboro-Blink-1.0](https://huggingface.co/oboro-ai/Oboro-Blink-1.0) (927 downloads) · [Oboro-MERT-V1-Expansion](https://huggingface.co/oboro-ai/Oboro-MERT-V1-Expansion) (161 downloads).
-- **Datasets:** [SBS-Music-Training](https://huggingface.co/datasets/oboro-ai/SBS-Music-Training) (146 downloads).
+
+| Type | Repository | All-time downloads |
+| --- | --- | ---: |
+| Model | [Oboro-Blink-1.0](https://huggingface.co/oboro-ai/Oboro-Blink-1.0) | 927 |
+| Model | [Oboro-MERT-V1-Expansion](https://huggingface.co/oboro-ai/Oboro-MERT-V1-Expansion) | 161 |
+| Dataset | [SBS-Music-Training](https://huggingface.co/datasets/oboro-ai/SBS-Music-Training) | 146 |
+
 <!-- OBORO_ALL_TIME_DOWNLOADS:END -->
 
 <!-- HF_TOTAL_DOWNLOADS:START -->
-**Total model & dataset downloads: 5,951 all-time** across [biscet](https://huggingface.co/biscet) and [Oboro AI](https://huggingface.co/oboro-ai).
+**Total Models and Datasets Downloads** · **5,951** all-time across [biscet](https://huggingface.co/biscet) and [Oboro AI](https://huggingface.co/oboro-ai).
 <!-- HF_TOTAL_DOWNLOADS:END -->
 
 ---
@@ -111,17 +144,25 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <td width="9999"><img src="assets/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="32" height="32" />&nbsp;
 <img src="assets/icons/typescript.png" alt="TypeScript" title="TypeScript" width="32" height="32" />&nbsp;
 <img src="assets/icons/python.svg" alt="Python" title="Python" width="32" height="32" />&nbsp;
-<img src="assets/icons/cplusplus.svg" alt="C++" title="C++" width="32" height="32" /></td>
+<img src="assets/icons/cplusplus.svg" alt="C++" title="C++" width="32" height="32" />&nbsp;
+<a href="https://go.dev/"><img src="assets/icons/go.svg" alt="Go" title="Go" width="32" height="32" /></a>&nbsp;
+<a href="https://en.cppreference.com/w/c"><img src="assets/icons/c.svg" alt="C" title="C" width="32" height="32" /></a>&nbsp;
+<a href="https://www.rust-lang.org/"><img src="assets/icons/rust.svg" alt="Rust" title="Rust" width="32" height="32" /></a></td>
 <td><strong>AI &amp; ML</strong></td>
 <td width="9999"><img src="assets/icons/pytorch.svg" alt="PyTorch" title="PyTorch" width="32" height="32" />&nbsp;
-<img src="assets/icons/numpy.svg" alt="NumPy" title="NumPy" width="32" height="32" /></td>
+<img src="assets/icons/numpy.svg" alt="NumPy" title="NumPy" width="32" height="32" />&nbsp;
+<a href="https://developer.nvidia.com/cuda-zone"><img src="assets/icons/cuda.svg" alt="NVIDIA CUDA" title="NVIDIA CUDA" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/ggml-org/llama.cpp"><img src="assets/icons/llama-cpp.svg" alt="llama.cpp" title="llama.cpp" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/huggingface/transformers"><img src="assets/icons/transformers.svg" alt="Hugging Face Transformers" title="Hugging Face Transformers" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/Comfy-Org/ComfyUI"><img src="assets/icons/comfyui.svg" alt="ComfyUI" title="ComfyUI" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td><strong>Web &amp; mobile</strong></td>
 <td width="9999"><img src="assets/icons/react.svg" alt="React" title="React" width="32" height="32" />&nbsp;
 <img src="assets/icons/react-native.svg" alt="React Native" title="React Native" width="32" height="32" />&nbsp;
 <img src="assets/icons/expo.svg" alt="Expo" title="Expo" width="32" height="32" />&nbsp;
-<img src="assets/icons/vue.png" alt="Vue" title="Vue" width="32" height="32" /></td>
+<img src="assets/icons/vue.png" alt="Vue" title="Vue" width="32" height="32" />&nbsp;
+<a href="https://svelte.dev/"><img src="assets/icons/svelte.svg" alt="Svelte / SvelteKit" title="Svelte / SvelteKit" width="32" height="32" /></a></td>
 <td><strong>Frameworks &amp; routing</strong></td>
 <td width="9999"><img src="assets/icons/nextjs.svg" alt="Next.js" title="Next.js" width="32" height="32" />&nbsp;
 <img src="assets/icons/react-router.svg" alt="React Router" title="React Router" width="32" height="32" /></td>
@@ -143,7 +184,9 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <td><strong>UI &amp; styling</strong></td>
 <td width="9999"><img src="assets/icons/sass.png" alt="Sass" title="Sass" width="32" height="32" />&nbsp;
 <img src="assets/icons/material-ui.png" alt="Material UI" title="Material UI" width="32" height="32" />&nbsp;
-<img src="assets/icons/tailwind-css.jpg" alt="Tailwind CSS" title="Tailwind CSS" width="32" height="32" /></td>
+<img src="assets/icons/tailwind-css.jpg" alt="Tailwind CSS" title="Tailwind CSS" width="32" height="32" />&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="assets/icons/html5.svg" alt="HTML5" title="HTML5" width="32" height="32" /></a>&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/icons/css3.svg" alt="CSS" title="CSS" width="32" height="32" /></a></td>
 <td><strong>Maps &amp; geospatial</strong></td>
 <td width="9999"><img src="assets/icons/maplibre.png" alt="MapLibre" title="MapLibre GL JS" width="32" height="32" />&nbsp;
 <a href="https://turfjs.org/"><img src="assets/icons/turf.svg" alt="Turf.js" title="Turf.js" width="32" height="32" /></a>&nbsp;
@@ -197,7 +240,18 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <a href="https://fast-check.dev/"><img src="assets/icons/fast-check.png" alt="fast-check" title="fast-check" width="32" height="32" /></a></td>
 <td><strong>Docs &amp; specs</strong></td>
 <td width="9999"><a href="https://vitepress.dev/"><img src="assets/icons/vitepress.svg" alt="VitePress" title="VitePress" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/Fission-AI/OpenSpec"><img src="assets/icons/openspec.png" alt="OpenSpec" title="OpenSpec" width="32" height="32" /></a></td>
+<a href="https://github.com/Fission-AI/OpenSpec"><img src="assets/icons/openspec.png" alt="OpenSpec" title="OpenSpec" width="32" height="32" /></a>&nbsp;
+<a href="https://squidfunk.github.io/mkdocs-material/"><img src="assets/icons/material-for-mkdocs.png" alt="MkDocs / Material for MkDocs" title="MkDocs / Material for MkDocs" width="32" height="32" /></a></td>
+</tr>
+<tr>
+<td><strong>Databases &amp; caching</strong></td>
+<td width="9999"><a href="https://sqlite.org/"><img src="assets/icons/sqlite.svg" alt="SQLite" title="SQLite" width="32" height="32" /></a>&nbsp;
+<a href="https://www.mongodb.com/"><img src="assets/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="32" height="32" /></a>&nbsp;
+<a href="https://www.postgresql.org/"><img src="assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="32" height="32" /></a>&nbsp;
+<a href="https://redis.io/"><img src="assets/icons/redis.svg" alt="Redis" title="Redis" width="32" height="32" /></a></td>
+<td><strong>Media processing</strong></td>
+<td width="9999"><a href="https://ffmpeg.org/"><img src="assets/icons/ffmpeg.svg" alt="FFmpeg" title="FFmpeg" width="32" height="32" /></a>&nbsp;
+<a href="https://librosa.org/"><img src="assets/icons/librosa.svg" alt="librosa" title="librosa" width="72" height="32" /></a></td>
 </tr>
 </tbody>
 </table>

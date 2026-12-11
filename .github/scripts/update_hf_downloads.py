@@ -58,11 +58,6 @@ def fetch_downloads(owner: str, kind: str) -> dict[str, int]:
     return counts
 
 
-def linked_count(name: str, url: str, total: int) -> str:
-    unit = "download" if total == 1 else "downloads"
-    return f"[{name}]({url}) ({total:,} {unit})"
-
-
 def replace_stats_block(readme: str, start: str, end: str, lines: list[str]) -> str:
     """Replace one marked statistics block, preserving the rest of the README."""
     if readme.count(start) != 1 or readme.count(end) != 1:
@@ -83,28 +78,30 @@ def main() -> None:
     total_downloads = 0
 
     for owner, start, end in PROFILE_BLOCKS:
-        groups = {"experiments": [], "models": [], "datasets": []}
+        groups = {"Experiment": [], "Model": [], "Dataset": []}
         for kind in ("models", "datasets"):
             counts = fetch_downloads(owner, kind)
             base_url = "https://huggingface.co" if kind == "models" else "https://huggingface.co/datasets"
 
             for repo_id, count in sorted(counts.items()):
                 name = repo_id.split("/", 1)[1]
-                group = "experiments" if kind == "models" and repo_id in EXPERIMENTAL_MODELS else kind
-                groups[group].append(linked_count(name, f"{base_url}/{repo_id}", count))
+                group = "Dataset" if kind == "datasets" else "Model"
+                if group == "Model" and repo_id in EXPERIMENTAL_MODELS:
+                    group = "Experiment"
+                groups[group].append(f"| {group} | [{name}]({base_url}/{repo_id}) | {count:,} |")
                 print(f"{kind}/{repo_id}: {count:,} all-time downloads")
 
             total_downloads += sum(counts.values())
 
-        lines = [
-            f"- **{group.title()}:** " + " · ".join(links) + "."
-            for group, links in groups.items() if links
-        ]
+        lines = ["", "| Type | Repository | All-time downloads |", "| --- | --- | ---: |"]
+        for rows in groups.values():
+            lines.extend(rows)
+        lines.append("")
         updated = replace_stats_block(updated, start, end, lines)
 
     updated = replace_stats_block(updated, TOTAL_START, TOTAL_END, [
         (
-            f"**Total model & dataset downloads: {total_downloads:,} all-time** "
+            f"**Total Models and Datasets Downloads** · **{total_downloads:,}** all-time "
             "across [biscet](https://huggingface.co/biscet) "
             "and [Oboro AI](https://huggingface.co/oboro-ai)."
         ),
