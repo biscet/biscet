@@ -60,8 +60,6 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 <br>
 
-**Model runtime & optimization:** llama.cpp (CUDA/Volta), GGUF K-quants, LoRA adapters, Flash Attention, KV-cache tuning, multi-GPU tensor placement, speculative decoding, and inference benchmarking.
-
 **Additional tooling:** BitFrost, LiteLLM
 
 ---
