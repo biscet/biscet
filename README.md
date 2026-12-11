@@ -322,9 +322,11 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 </picture>
 <!-- PRIVATE_LANGUAGE_STATS:END -->
 
-<p><a href="mailto:befealmellow@gmail.com"><img src="assets/icons/gmail.svg" alt="" width="24" height="24" hspace="6" align="absmiddle" />GMAIL</a></p>
-<p><a href="https://t.me/biscet16581"><img src="assets/icons/telegram.svg" alt="" width="24" height="24" hspace="6" align="absmiddle" />Telegram</a></p>
-<p><a href="https://vk.com/id607761386"><img src="assets/icons/vk.svg" alt="" width="24" height="24" hspace="6" align="absmiddle" />VK</a></p>
+<p>
+  <a href="mailto:befealmellow@gmail.com"><img src="assets/contacts/gmail.svg" alt="GMAIL" width="224" height="44" align="top" /></a><br>
+  <a href="https://t.me/biscet16581"><img src="assets/contacts/telegram.svg" alt="Telegram" width="224" height="44" align="top" /></a><br>
+  <a href="https://vk.com/id607761386"><img src="assets/contacts/vk.svg" alt="VK" width="224" height="44" align="top" /></a>
+</p>
 
 <br clear="both" />
 
