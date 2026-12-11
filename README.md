@@ -78,6 +78,8 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 </tbody>
 </table>
 
+<br>
+
 ---
 
 ### AI projects, models & datasets
