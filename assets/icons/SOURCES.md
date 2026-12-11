@@ -54,12 +54,11 @@ The Vane icon is the 256 × 256 image from its original ICO file, saved as a PNG
 - [NVIDIA CUDA](https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/nvidia-color.svg)
 - [Open Interpreter](https://www.openinterpreter.com/icon.svg)
 - [PostgreSQL](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg)
-- [Qwen Desktop](https://raw.githubusercontent.com/QwenLM/qwen-code/main/packages/desktop/src-tauri/icons/128x128.png)
 - [Redis](https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg)
 - [Rust](https://cdn.simpleicons.org/rust/B05C3B)
 - [SQLite](https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg)
 - [Svelte](https://raw.githubusercontent.com/devicons/devicon/master/icons/svelte/svelte-original.svg)
 - [TandemLLM](https://raw.githubusercontent.com/TandemLLM/TandemEngine/main/docs/media/logo.svg)
-- [ThunderLLM](https://raw.githubusercontent.com/biscet/ThunderLLM/runtime/media/thunderllm.svg)
+- [Whisper (Lucide audio-lines)](https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/audio-lines.svg)
 
-Whisper uses the OpenAI mark and faster-whisper uses the SYSTRAN organization avatar. The ThunderLLM icon uses the lightning bolt from the project banner. The llama.cpp mark uses a mid-tone fill for light and dark backgrounds.
+faster-whisper uses the SYSTRAN organization avatar. The llama.cpp mark uses a mid-tone fill for light and dark backgrounds.

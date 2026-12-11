@@ -59,19 +59,17 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 </tr>
 <tr>
 <td width="210"><strong>Speech recognition</strong></td>
-<td width="9999"><a href="https://github.com/openai/whisper"><img src="assets/icons/chatgpt.webp" alt="OpenAI Whisper" title="OpenAI Whisper" width="32" height="32" /></a>&nbsp;
+<td width="9999"><a href="https://github.com/openai/whisper"><img src="assets/icons/whisper.svg" alt="OpenAI Whisper" title="OpenAI Whisper" width="32" height="32" /></a>&nbsp;
 <a href="https://github.com/SYSTRAN/faster-whisper"><img src="assets/icons/faster-whisper.png" alt="faster-whisper" title="faster-whisper" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td width="210"><strong>Computer use</strong></td>
-<td width="9999"><a href="https://github.com/QwenLM/qwen-code/tree/main/packages/desktop"><img src="assets/icons/qwen-desktop.png" alt="Qwen Desktop" title="Qwen Desktop" width="32" height="32" /></a>&nbsp;
-<a href="https://cua.ai/docs/cua-driver/quickstart"><img src="assets/icons/cua-driver.png" alt="CuaDriver" title="CuaDriver" width="32" height="32" /></a>&nbsp;
+<td width="9999"><a href="https://cua.ai/docs/cua-driver/quickstart"><img src="assets/icons/cua-driver.png" alt="Qwen Desktop with CuaDriver" title="Qwen Desktop with CuaDriver" width="32" height="32" /></a>&nbsp;
 <a href="https://www.openinterpreter.com/"><img src="assets/icons/open-interpreter.svg" alt="Open Interpreter" title="Open Interpreter" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td width="210"><strong>Local inference</strong></td>
-<td width="9999"><a href="https://github.com/biscet/ThunderLLM"><img src="assets/icons/thunderllm.svg" alt="ThunderLLM" title="ThunderLLM" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/TandemLLM/TandemEngine"><img src="assets/icons/tandemllm.svg" alt="TandemLLM" title="TandemLLM" width="32" height="32" /></a>&nbsp;
+<td width="9999"><a href="https://github.com/TandemLLM/TandemEngine"><img src="assets/icons/tandemllm.svg" alt="TandemLLM" title="TandemLLM" width="32" height="32" /></a>&nbsp;
 <a href="https://github.com/ml-explore/mlx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mlx-dark.svg" /><img src="assets/icons/mlx.svg" alt="MLX" title="MLX" width="80" height="26" /></picture></a></td>
 </tr>
 <tr>
@@ -89,9 +87,6 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 | Project | What it does |
 | --- | --- |
 | [ThunderLLM](https://github.com/biscet/ThunderLLM) | Serves GGUF models on Volta and mixed NVIDIA GPUs with a llama.cpp-based CLI and an OpenAI-compatible API. |
-| [LibreChat](https://github.com/biscet/LibreChat) | Chat interface for local LLMs with KV cache reuse, reasoning controls, context budgeting and MCP web search. |
-| [Navidrome](https://github.com/biscet/Navidrome) | Self-hosted music server with local AI music discovery and cross-device playback. |
-| [FLUX Studio](https://github.com/biscet/FluxStudio) | ComfyUI interface for image generation, masked photo editing and video generation. |
 | [Model Improvement Lab](https://github.com/biscet/ImprovementLab) | Trains and evaluates music retrieval models, multimodal adapters and LLM drafts. |
 | [LM Docs](https://github.com/biscet/LM-Docs) | English and Russian guides to LLM training, GPU inference and music retrieval. |
 | [OboroLabs](https://github.com/OboroAI/OboroLabs) | Benchmarks LLM inference, music retrieval and ComfyUI image generation for [Oboro AI](https://github.com/OboroAI), which develops and optimizes models for local use. |
@@ -127,7 +122,7 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <!-- OBORO_ALL_TIME_DOWNLOADS:END -->
 
 <!-- HF_TOTAL_DOWNLOADS:START -->
-**Total Models and Datasets Downloads** · **5,951** all-time across [biscet](https://huggingface.co/biscet) and [Oboro AI](https://huggingface.co/oboro-ai).
+**Total Models and Datasets Downloads** · **5,951** all-time
 <!-- HF_TOTAL_DOWNLOADS:END -->
 
 ---
@@ -152,9 +147,7 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <td width="9999"><img src="assets/icons/pytorch.svg" alt="PyTorch" title="PyTorch" width="32" height="32" />&nbsp;
 <img src="assets/icons/numpy.svg" alt="NumPy" title="NumPy" width="32" height="32" />&nbsp;
 <a href="https://developer.nvidia.com/cuda-zone"><img src="assets/icons/cuda.svg" alt="NVIDIA CUDA" title="NVIDIA CUDA" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/ggml-org/llama.cpp"><img src="assets/icons/llama-cpp.svg" alt="llama.cpp" title="llama.cpp" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/huggingface/transformers"><img src="assets/icons/transformers.svg" alt="Hugging Face Transformers" title="Hugging Face Transformers" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/Comfy-Org/ComfyUI"><img src="assets/icons/comfyui.svg" alt="ComfyUI" title="ComfyUI" width="32" height="32" /></a></td>
+<a href="https://github.com/ggml-org/llama.cpp"><img src="assets/icons/llama-cpp.svg" alt="llama.cpp" title="llama.cpp" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td><strong>Web &amp; mobile</strong></td>
@@ -269,8 +262,7 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <!-- PRIVATE_LANGUAGE_STATS:END -->
 
 <p><strong>Connect with me</strong></p>
-<p><a href="https://huggingface.co/biscet"><img src="assets/icons/huggingface.svg" alt="Hugging Face" title="Hugging Face" width="32" height="32" /></a>&emsp;&emsp;
-<a href="https://t.me/biscet16581"><img src="assets/icons/telegram.svg" alt="Telegram" title="Telegram" width="32" height="32" /></a>&nbsp;&nbsp;<a href="https://vk.com/id607761386"><img src="assets/icons/vk.svg" alt="VK" title="VK" width="32" height="32" /></a>&nbsp;&nbsp;<a href="mailto:befealmellow@gmail.com"><img src="assets/icons/gmail.svg" alt="Email" title="Email" width="32" height="32" /></a>&emsp;&emsp;
+<p><a href="https://t.me/biscet16581"><img src="assets/icons/telegram.svg" alt="Telegram" title="Telegram" width="32" height="32" /></a>&nbsp;&nbsp;<a href="https://vk.com/id607761386"><img src="assets/icons/vk.svg" alt="VK" title="VK" width="32" height="32" /></a>&nbsp;&nbsp;<a href="mailto:befealmellow@gmail.com"><img src="assets/icons/gmail.svg" alt="Email" title="Email" width="32" height="32" /></a>&emsp;&emsp;
 <a href="https://togliatti.hh.ru/resume/b27a8469ff09bddac80039ed1f5358466e6534"><img src="assets/icons/headhunter.png" alt="hh.ru" title="hh.ru" width="32" height="32" /></a>&nbsp;&nbsp;<a href="https://career.habr.com/biscet"><img src="assets/icons/habr-career.png" alt="Habr Career" title="Habr Career" width="32" height="32" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/egor-prokhorov-81a881261/"><img src="assets/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="32" height="32" /></a></p>
 
 <br clear="both" />
