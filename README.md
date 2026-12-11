@@ -10,13 +10,13 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 <table width="100%">
 <tr>
-<td width="5000" height="88" valign="middle">
-  <p><a href="https://github.com/users/biscet/projects/2"><img src="assets/icons/project-table.svg" alt="" width="24" height="16" align="absmiddle" /><strong>Self-Hosted Apps</strong></a></p>
-  <p><strong>Apps I host myself.</strong></p>
+<td width="5000" height="68" valign="middle">
+  <a href="https://github.com/users/biscet/projects/2"><img src="assets/icons/project-table.svg" alt="" width="36" height="28" align="absmiddle" /><strong>Self-Hosted Apps</strong></a><br>
+  <strong>Apps I host myself.</strong>
 </td>
-<td width="5000" height="88" valign="middle">
-  <p><a href="https://github.com/users/biscet/projects/1"><img src="assets/icons/project-table.svg" alt="" width="24" height="16" align="absmiddle" /><strong>AI &amp; ML</strong></a></p>
-  <p><strong>My experiments with local AI models.</strong></p>
+<td width="5000" height="68" valign="middle">
+  <a href="https://github.com/users/biscet/projects/1"><img src="assets/icons/project-table.svg" alt="" width="36" height="28" align="absmiddle" /><strong>AI &amp; ML</strong></a><br>
+  <strong>My experiments with local AI models.</strong>
 </td>
 </tr>
 </table>
@@ -322,8 +322,9 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 </picture>
 <!-- PRIVATE_LANGUAGE_STATS:END -->
 
-<p><strong>Connect with me</strong></p>
-<p><a href="https://t.me/biscet16581"><img src="assets/icons/telegram.svg" alt="Telegram" title="Telegram" width="32" height="32" /></a>&nbsp;&nbsp;<a href="https://vk.com/id607761386"><img src="assets/icons/vk.svg" alt="VK" title="VK" width="32" height="32" /></a>&nbsp;&nbsp;<a href="mailto:befealmellow@gmail.com"><img src="assets/icons/gmail.svg" alt="Email" title="Email" width="32" height="32" /></a></p>
+<p><a href="mailto:befealmellow@gmail.com"><img src="assets/icons/gmail.svg" alt="" width="24" height="24" hspace="6" align="absmiddle" />GMAIL</a></p>
+<p><a href="https://t.me/biscet16581"><img src="assets/icons/telegram.svg" alt="" width="24" height="24" hspace="6" align="absmiddle" />Telegram</a></p>
+<p><a href="https://vk.com/id607761386"><img src="assets/icons/vk.svg" alt="" width="24" height="24" hspace="6" align="absmiddle" />VK</a></p>
 
 <br clear="both" />
 
