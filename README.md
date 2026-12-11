@@ -323,8 +323,7 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <!-- PRIVATE_LANGUAGE_STATS:END -->
 
 <p><strong>Connect with me</strong></p>
-<p><a href="https://t.me/biscet16581"><img src="assets/icons/telegram.svg" alt="Telegram" title="Telegram" width="32" height="32" /></a>&nbsp;&nbsp;<a href="https://vk.com/id607761386"><img src="assets/icons/vk.svg" alt="VK" title="VK" width="32" height="32" /></a>&nbsp;&nbsp;<a href="mailto:befealmellow@gmail.com"><img src="assets/icons/gmail.svg" alt="Email" title="Email" width="32" height="32" /></a>&emsp;&emsp;
-<a href="https://togliatti.hh.ru/resume/b27a8469ff09bddac80039ed1f5358466e6534"><img src="assets/icons/headhunter.png" alt="hh.ru" title="hh.ru" width="32" height="32" /></a>&nbsp;&nbsp;<a href="https://career.habr.com/biscet"><img src="assets/icons/habr-career.png" alt="Habr Career" title="Habr Career" width="32" height="32" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/egor-prokhorov-81a881261/"><img src="assets/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="32" height="32" /></a></p>
+<p><a href="https://t.me/biscet16581"><img src="assets/icons/telegram.svg" alt="Telegram" title="Telegram" width="32" height="32" /></a>&nbsp;&nbsp;<a href="https://vk.com/id607761386"><img src="assets/icons/vk.svg" alt="VK" title="VK" width="32" height="32" /></a>&nbsp;&nbsp;<a href="mailto:befealmellow@gmail.com"><img src="assets/icons/gmail.svg" alt="Email" title="Email" width="32" height="32" /></a></p>
 
 <br clear="both" />
 
@@ -333,5 +332,3 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 [upwork]: https://www.upwork.com/freelancers/~01b350467f78c03786
 [gmail]: mailto:befealmellow@gmail.com
 [telegram]: https://t.me/biscet16581
-[habr]: https://career.habr.com/biscet
-[hhru]: https://togliatti.hh.ru/resume/b27a8469ff09bddac80039ed1f5358466e6534
