@@ -6,6 +6,8 @@ I build web and mobile apps, from the UI to the backend. I also build desktop ap
 
 I prepare datasets, fine-tune language models, and optimize inference with llama.cpp so models run faster and use less memory. I publish my models and datasets on Hugging Face.
 
+<br>
+
 ---
 
 <br>
