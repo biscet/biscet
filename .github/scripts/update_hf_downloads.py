@@ -99,13 +99,8 @@ def main() -> None:
         lines.append("")
         updated = replace_stats_block(updated, start, end, lines)
 
-    updated = replace_stats_block(updated, TOTAL_START, TOTAL_END, [
-        (
-            f"**Total Models and Datasets Downloads** · **{total_downloads:,}** all-time "
-            "across [biscet](https://huggingface.co/biscet) "
-            "and [Oboro AI](https://huggingface.co/oboro-ai)."
-        ),
-    ])
+    total_line = f"**Total Models and Datasets Downloads** · **{total_downloads:,}** all-time"
+    updated = replace_stats_block(updated, TOTAL_START, TOTAL_END, [total_line])
 
     if updated != original:
         readme.write_text(updated, encoding="utf-8")
