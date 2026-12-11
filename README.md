@@ -316,9 +316,9 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 <!-- PRIVATE_LANGUAGE_STATS:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=96d6c61a24b1" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg?v=96d6c61a24b1" />
-  <img align="right" src="assets/languages-light.svg?v=96d6c61a24b1" alt="Most used languages, including private repositories" width="360" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=9524ddf3336f" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg?v=9524ddf3336f" />
+  <img align="right" src="assets/languages-light.svg?v=9524ddf3336f" alt="Most used languages, including private repositories" width="360" />
 </picture>
 <!-- PRIVATE_LANGUAGE_STATS:END -->
 
