@@ -50,7 +50,7 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <td width="210"><strong>Music&nbsp;&amp;&nbsp;audio</strong></td>
 <td width="9999"><a href="https://github.com/ace-step/ACE-Step-DAW"><img src="assets/icons/ace-step-daw.png" alt="ACE-Step DAW" title="ACE-Step DAW" width="32" height="32" /></a>&nbsp;
 <a href="https://flowmusic.google/"><img src="assets/icons/google-flow-music.png" alt="Google Flow Music" title="Google Flow Music" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/biscet/Navidrome"><img src="assets/icons/navidrome.png" alt="Navidrome" title="Navidrome" width="32" height="32" /></a></td>
+<a href="https://github.com/biscet/Navidrome"><img src="assets/icons/navidrome.svg" alt="Navidrome Studio" title="Navidrome Studio" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td width="210"><strong>Fine&#8209;tuning&nbsp;&amp;&nbsp;training</strong></td>
@@ -71,7 +71,8 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 </tr>
 <tr>
 <td width="210"><strong>Local inference</strong></td>
-<td width="9999"><a href="https://github.com/TandemLLM/TandemEngine"><img src="assets/icons/tandemllm.svg" alt="TandemLLM" title="TandemLLM" width="32" height="32" /></a>&nbsp;
+<td width="9999"><a href="https://github.com/biscet/ThunderLLM"><img src="assets/icons/thunderllm.svg" alt="ThunderLLM" title="ThunderLLM" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/ggml-org/llama.cpp"><img src="assets/icons/llama-cpp.svg" alt="llama.cpp" title="llama.cpp" width="32" height="32" /></a>&nbsp;
 <a href="https://github.com/ml-explore/mlx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mlx-dark.svg" /><img src="assets/icons/mlx.svg" alt="MLX" title="MLX" width="80" height="26" /></picture></a></td>
 </tr>
 <tr>
@@ -199,8 +200,7 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <td><strong>AI &amp; ML</strong></td>
 <td width="9999"><img src="assets/icons/pytorch.svg" alt="PyTorch" title="PyTorch" width="32" height="32" />&nbsp;
 <img src="assets/icons/numpy.svg" alt="NumPy" title="NumPy" width="32" height="32" />&nbsp;
-<a href="https://developer.nvidia.com/cuda-zone"><img src="assets/icons/cuda.svg" alt="NVIDIA CUDA" title="NVIDIA CUDA" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/ggml-org/llama.cpp"><img src="assets/icons/llama-cpp.svg" alt="llama.cpp" title="llama.cpp" width="32" height="32" /></a></td>
+<a href="https://developer.nvidia.com/cuda-zone"><img src="assets/icons/cuda.svg" alt="NVIDIA CUDA" title="NVIDIA CUDA" width="32" height="32" /></a></td>
 </tr>
 <tr>
 <td><strong>Web &amp; mobile</strong></td>
