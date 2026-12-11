@@ -6,6 +6,15 @@ I build web and mobile apps, from the UI to the backend. I also build desktop ap
 
 I prepare datasets, fine-tune language models, and optimize inference with llama.cpp so models run faster and use less memory. I publish my models and datasets on Hugging Face.
 
+### Future plans
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top"><strong><a href="https://github.com/users/biscet/projects/2">Self-Hosted Apps</a></strong><br>Apps I host myself.</td>
+<td width="50%" valign="top"><strong><a href="https://github.com/users/biscet/projects/1">AI &amp; ML</a></strong><br>My experiments with local AI models.</td>
+</tr>
+</table>
+
 <br>
 
 ---
