@@ -84,6 +84,8 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 ---
 
+<br>
+
 ### AI projects, models & datasets
 
 | Project | What it does |
@@ -127,7 +129,11 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 **Total Models and Datasets Downloads** · **5,951** all-time
 <!-- HF_TOTAL_DOWNLOADS:END -->
 
+<br>
+
 ---
+
+<br>
 
 ## Technologies I use
 
@@ -251,7 +257,11 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 </tbody>
 </table>
 
+<br>
+
 ---
+
+<br>
 
 ## Links
 
