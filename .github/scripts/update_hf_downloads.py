@@ -4,6 +4,7 @@
 import json
 import re
 import time
+from html import escape
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
@@ -78,7 +79,7 @@ def main() -> None:
     total_downloads = 0
 
     for owner, start, end in PROFILE_BLOCKS:
-        groups = {"Experiment": [], "Model": [], "Dataset": []}
+        groups = {"Model (experiment)": [], "Model": [], "Dataset": []}
         for kind in ("models", "datasets"):
             counts = fetch_downloads(owner, kind)
             base_url = "https://huggingface.co" if kind == "models" else "https://huggingface.co/datasets"
@@ -87,16 +88,28 @@ def main() -> None:
                 name = repo_id.split("/", 1)[1]
                 group = "Dataset" if kind == "datasets" else "Model"
                 if group == "Model" and repo_id in EXPERIMENTAL_MODELS:
-                    group = "Experiment"
-                groups[group].append(f"| {group} | [{name}]({base_url}/{repo_id}) | {count:,} |")
+                    group = "Model (experiment)"
+
+                groups[group].append(
+                    f'<tr><td>{group}</td><td><a href="{base_url}/{escape(repo_id)}">{escape(name)}</a></td>'
+                    f'<td align="right">{count:,}</td></tr>'
+                )
                 print(f"{kind}/{repo_id}: {count:,} all-time downloads")
 
             total_downloads += sum(counts.values())
 
-        lines = ["", "| Type | Repository | All-time downloads |", "| --- | --- | ---: |"]
+        lines = [
+            "",
+            '<table width="100%">',
+            "<thead>",
+            '<tr><th width="200" align="left">Type</th><th width="610" align="left">Repository</th>'
+            '<th width="220" align="right">All-time downloads</th></tr>',
+            "</thead>",
+            "<tbody>",
+        ]
         for rows in groups.values():
             lines.extend(rows)
-        lines.append("")
+        lines.extend(["</tbody>", "</table>", ""])
         updated = replace_stats_block(updated, start, end, lines)
 
     total_line = f"**Total Models and Datasets Downloads** · **{total_downloads:,}** all-time"

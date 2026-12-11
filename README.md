@@ -90,28 +90,66 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 ### AI projects, models & datasets
 
-| Project | What it does |
-| --- | --- |
-| [ThunderLLM](https://github.com/biscet/ThunderLLM) | Serves GGUF models on Volta and mixed NVIDIA GPUs with a llama.cpp-based CLI and an OpenAI-compatible API. |
-| [Model Improvement Lab](https://github.com/biscet/ImprovementLab) | Trains and evaluates music retrieval models, multimodal adapters and LLM drafts. |
-| [LM Docs](https://github.com/biscet/LM-Docs) | English and Russian guides to LLM training, GPU inference and music retrieval. |
-| [OboroLabs](https://github.com/OboroAI/OboroLabs) | Benchmarks LLM inference, music retrieval and ComfyUI image generation for [Oboro AI](https://github.com/OboroAI), which develops and optimizes models for local use. |
+<table width="100%">
+<thead>
+<tr><th width="230" align="left">Project</th><th width="900" align="left">What it does</th></tr>
+</thead>
+<tbody>
+<tr><th colspan="2" scope="rowgroup" align="left">Personal projects</th></tr>
+<tr>
+<td><a href="https://github.com/biscet/ThunderLLM">ThunderLLM</a></td>
+<td>Serves GGUF models on Volta and mixed NVIDIA GPUs with a llama.cpp-based CLI and an OpenAI-compatible API.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/biscet/LibreChat">LibreChat</a></td>
+<td>Runs local LLM chats with KV cache reuse, reasoning controls, context budgeting and MCP web search.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/biscet/Navidrome">Navidrome</a></td>
+<td>Streams a self-hosted music library across devices and uses local AI to help listeners discover music.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/biscet/FluxStudio">FluxStudio</a></td>
+<td>Generates images and videos and edits masked regions of photos through a self-hosted ComfyUI interface.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/biscet/ImprovementLab">Model Improvement Lab</a></td>
+<td>Trains and evaluates music retrieval models, multimodal adapters and LLM drafts.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/biscet/LM-Docs">LM Docs</a></td>
+<td>English and Russian guides to LLM training, GPU inference and music retrieval.</td>
+</tr>
+</tbody>
+<tbody>
+<tr><th colspan="2" scope="rowgroup" align="left">Oboro AI projects</th></tr>
+<tr>
+<td><a href="https://github.com/OboroAI/OboroLabs">OboroLabs</a></td>
+<td>Benchmarks LLM inference, music retrieval and ComfyUI image generation for <a href="https://github.com/OboroAI">Oboro AI</a>, which develops and optimizes models for local use.</td>
+</tr>
+</tbody>
+</table>
 
 #### [biscet on Hugging Face](https://huggingface.co/biscet)
 
 <!-- HF_ALL_TIME_DOWNLOADS:START -->
 
-| Type | Repository | All-time downloads |
-| --- | --- | ---: |
-| Experiment | [GLM-5.3-Flash-34B-A17B](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B) | 1,193 |
-| Experiment | [GLM-5.3-Flash-34B-A17B-Utility](https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility) | 16 |
-| Model | [Whittle-35B-A3B-DFlash2](https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2) | 331 |
-| Model | [Whittle-35B-A3B-Vision](https://huggingface.co/biscet/Whittle-35B-A3B-Vision) | 537 |
-| Dataset | [CodeThinker-DeepSeek-Agentic](https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic) | 882 |
-| Dataset | [DFlash-Codex-TraceMix-Lite](https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite) | 348 |
-| Dataset | [DFlash-DeepSeek-TraceMix](https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix) | 1,053 |
-| Dataset | [PostPrune-Codex-TraceMix](https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix) | 103 |
-| Dataset | [SonicRank-Codex-10K](https://huggingface.co/datasets/biscet/SonicRank-Codex-10K) | 254 |
+<table width="100%">
+<thead>
+<tr><th width="200" align="left">Type</th><th width="610" align="left">Repository</th><th width="220" align="right">All-time downloads</th></tr>
+</thead>
+<tbody>
+<tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B">GLM-5.3-Flash-34B-A17B</a></td><td align="right">1,193</td></tr>
+<tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility">GLM-5.3-Flash-34B-A17B-Utility</a></td><td align="right">16</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2">Whittle-35B-A3B-DFlash2</a></td><td align="right">331</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-Vision">Whittle-35B-A3B-Vision</a></td><td align="right">537</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic">CodeThinker-DeepSeek-Agentic</a></td><td align="right">882</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite">DFlash-Codex-TraceMix-Lite</a></td><td align="right">348</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix">DFlash-DeepSeek-TraceMix</a></td><td align="right">1,053</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix">PostPrune-Codex-TraceMix</a></td><td align="right">103</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/SonicRank-Codex-10K">SonicRank-Codex-10K</a></td><td align="right">254</td></tr>
+</tbody>
+</table>
 
 <!-- HF_ALL_TIME_DOWNLOADS:END -->
 
@@ -119,11 +157,16 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 <!-- OBORO_ALL_TIME_DOWNLOADS:START -->
 
-| Type | Repository | All-time downloads |
-| --- | --- | ---: |
-| Model | [Oboro-Blink-1.0](https://huggingface.co/oboro-ai/Oboro-Blink-1.0) | 927 |
-| Model | [Oboro-MERT-V1-Expansion](https://huggingface.co/oboro-ai/Oboro-MERT-V1-Expansion) | 161 |
-| Dataset | [SBS-Music-Training](https://huggingface.co/datasets/oboro-ai/SBS-Music-Training) | 146 |
+<table width="100%">
+<thead>
+<tr><th width="200" align="left">Type</th><th width="610" align="left">Repository</th><th width="220" align="right">All-time downloads</th></tr>
+</thead>
+<tbody>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a></td><td align="right">927</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MERT-V1-Expansion">Oboro-MERT-V1-Expansion</a></td><td align="right">161</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a></td><td align="right">146</td></tr>
+</tbody>
+</table>
 
 <!-- OBORO_ALL_TIME_DOWNLOADS:END -->
 
