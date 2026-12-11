@@ -15,70 +15,63 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 ## Local & Cloud AI tooling
 
 <table width="100%">
+<thead>
+<tr><th colspan="2" width="5000" nowrap>Assistants &amp; applications</th><th colspan="2" width="5000" nowrap>Model tooling &amp; automation</th></tr>
+</thead>
 <tbody>
 <tr>
-<td width="210"><strong>CLI&nbsp;agents</strong></td>
-<td width="9999"><img src="assets/icons/claude-code.svg" alt="Claude Code" title="Claude Code" width="32" height="32" />&nbsp;
+<td width="130"><strong>CLI agents</strong></td>
+<td width="390"><img src="assets/icons/claude-code.svg" alt="Claude Code" title="Claude Code" width="32" height="32" />&nbsp;
 <img src="assets/icons/codex.svg" alt="Codex" title="Codex" width="32" height="32" />&nbsp;
 <img src="assets/icons/opencode.svg" alt="OpenCode" title="OpenCode" width="32" height="32" />&nbsp;
 <img src="assets/icons/qwen-code.svg" alt="Qwen Code" title="Qwen Code" width="32" height="32" />&nbsp;
 <img src="assets/icons/deepseek-harness.svg" alt="DeepSeek Harness" title="DeepSeek Harness" width="32" height="32" /></td>
-</tr>
-<tr>
-<td width="210"><strong>AI&nbsp;editors</strong></td>
-<td width="9999"><img src="assets/icons/antigravity.svg" alt="Antigravity" title="Antigravity" width="32" height="32" />&nbsp;
-<img src="assets/icons/cursor.svg" alt="Cursor" title="Cursor" width="32" height="32" /></td>
-</tr>
-<tr>
-<td width="210"><strong>AI&nbsp;platforms</strong></td>
-<td width="9999"><a href="https://venice.ai/"><img src="assets/icons/venice.svg" alt="Venice" title="Venice" width="32" height="32" /></a>&nbsp;
-<a href="https://chatgpt.com/"><img src="assets/icons/chatgpt.webp" alt="ChatGPT" title="ChatGPT" width="32" height="32" /></a>&nbsp;
-<a href="https://gemini.google.com/"><img src="assets/icons/gemini.svg" alt="Gemini" title="Gemini" width="32" height="32" /></a>&nbsp;
-<a href="https://www.perplexity.ai/"><img src="assets/icons/perplexity.svg" alt="Perplexity" title="Perplexity" width="32" height="32" /></a></td>
-</tr>
-<tr>
-<td width="210"><strong>Search&nbsp;&amp;&nbsp;chat</strong></td>
-<td width="9999"><a href="https://github.com/ItzCrazyKns/Vane"><img src="assets/icons/vane.png" alt="Vane" title="Vane" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/biscet/LibreChat"><img src="assets/icons/librechat.svg" alt="LibreChat" title="LibreChat" width="32" height="32" /></a></td>
-</tr>
-<tr>
-<td width="210"><strong>Images&nbsp;&amp;&nbsp;workflows</strong></td>
-<td width="9999"><a href="https://github.com/Comfy-Org/ComfyUI"><img src="assets/icons/comfyui.svg" alt="ComfyUI" title="ComfyUI" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/biscet/FluxStudio"><img src="assets/icons/flux-studio.svg" alt="FLUX Studio" title="FLUX Studio" width="32" height="32" /></a></td>
-</tr>
-<tr>
-<td width="210"><strong>Music&nbsp;&amp;&nbsp;audio</strong></td>
-<td width="9999"><a href="https://github.com/ace-step/ACE-Step-DAW"><img src="assets/icons/ace-step-daw.png" alt="ACE-Step DAW" title="ACE-Step DAW" width="32" height="32" /></a>&nbsp;
-<a href="https://flowmusic.google/"><img src="assets/icons/google-flow-music.png" alt="Google Flow Music" title="Google Flow Music" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/biscet/Navidrome"><img src="assets/icons/navidrome.svg" alt="Navidrome Studio" title="Navidrome Studio" width="32" height="32" /></a></td>
-</tr>
-<tr>
-<td width="210"><strong>Fine&#8209;tuning&nbsp;&amp;&nbsp;training</strong></td>
-<td width="9999"><a href="https://github.com/unslothai/unsloth"><img src="assets/icons/unsloth.svg" alt="Unsloth" title="Unsloth" width="32" height="32" /></a>&nbsp;
+<td rowspan="2" width="130"><strong>Fine&#8209;tuning &amp; training</strong></td>
+<td rowspan="2" width="390"><a href="https://github.com/unslothai/unsloth"><img src="assets/icons/unsloth.svg" alt="Unsloth" title="Unsloth" width="32" height="32" /></a>&nbsp;
 <a href="https://github.com/hiyouga/LlamaFactory"><img src="assets/icons/llama-factory.png" alt="LLaMA-Factory" title="LLaMA-Factory" width="112" height="32" /></a>&nbsp;
 <a href="https://github.com/huggingface/transformers"><img src="assets/icons/transformers.svg" alt="Transformers" title="Transformers" width="32" height="32" /></a>&nbsp;
 <a href="https://colab.research.google.com/"><img src="assets/icons/google-colab.png" alt="Google Colab" title="Google Colab" width="32" height="32" /></a></td>
 </tr>
 <tr>
-<td width="210"><strong>Speech recognition</strong></td>
-<td width="9999"><a href="https://github.com/openai/whisper"><img src="assets/icons/whisper.svg" alt="OpenAI Whisper" title="OpenAI Whisper" width="32" height="32" /></a>&nbsp;
-<a href="https://github.com/SYSTRAN/faster-whisper"><img src="assets/icons/faster-whisper.png" alt="faster-whisper" title="faster-whisper" width="32" height="32" /></a></td>
+<td width="130"><strong>AI editors</strong></td>
+<td width="390"><img src="assets/icons/antigravity.svg" alt="Antigravity" title="Antigravity" width="32" height="32" />&nbsp;
+<img src="assets/icons/cursor.svg" alt="Cursor" title="Cursor" width="32" height="32" /></td>
 </tr>
 <tr>
-<td width="210"><strong>Computer use</strong></td>
-<td width="9999"><a href="https://cua.ai/docs/cua-driver/quickstart"><img src="assets/icons/cua-driver.png" alt="Qwen Desktop with CuaDriver" title="Qwen Desktop with CuaDriver" width="32" height="32" /></a>&nbsp;
-<a href="https://www.openinterpreter.com/"><img src="assets/icons/open-interpreter.svg" alt="Open Interpreter" title="Open Interpreter" width="32" height="32" /></a></td>
-</tr>
-<tr>
-<td width="210"><strong>Local inference</strong></td>
-<td width="9999"><a href="https://github.com/biscet/ThunderLLM"><img src="assets/icons/thunderllm.svg" alt="ThunderLLM" title="ThunderLLM" width="32" height="32" /></a>&nbsp;
+<td width="130"><strong>AI platforms</strong></td>
+<td width="390"><a href="https://venice.ai/"><img src="assets/icons/venice.svg" alt="Venice" title="Venice" width="32" height="32" /></a>&nbsp;
+<a href="https://chatgpt.com/"><img src="assets/icons/chatgpt.webp" alt="ChatGPT" title="ChatGPT" width="32" height="32" /></a>&nbsp;
+<a href="https://gemini.google.com/"><img src="assets/icons/gemini.svg" alt="Gemini" title="Gemini" width="32" height="32" /></a>&nbsp;
+<a href="https://www.perplexity.ai/"><img src="assets/icons/perplexity.svg" alt="Perplexity" title="Perplexity" width="32" height="32" /></a></td>
+<td width="130"><strong>Local inference</strong></td>
+<td width="390"><a href="https://github.com/biscet/ThunderLLM"><img src="assets/icons/thunderllm.svg" alt="ThunderLLM" title="ThunderLLM" width="32" height="32" /></a>&nbsp;
 <a href="https://github.com/ggml-org/llama.cpp"><img src="assets/icons/llama-cpp.svg" alt="llama.cpp" title="llama.cpp" width="32" height="32" /></a>&nbsp;
 <a href="https://github.com/ml-explore/mlx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/mlx-dark.svg" /><img src="assets/icons/mlx.svg" alt="MLX" title="MLX" width="80" height="26" /></picture></a></td>
 </tr>
 <tr>
-<td width="210"><strong>LLM gateways</strong></td>
-<td width="9999"><a href="https://github.com/maximhq/bifrost"><img src="assets/icons/bifrost.png" alt="Bifrost" title="Bifrost" width="32" height="32" /></a>&nbsp;
+<td width="130"><strong>Search &amp; chat</strong></td>
+<td width="390"><a href="https://github.com/ItzCrazyKns/Vane"><img src="assets/icons/vane.png" alt="Vane" title="Vane" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/biscet/LibreChat"><img src="assets/icons/librechat.svg" alt="LibreChat" title="LibreChat" width="32" height="32" /></a></td>
+<td width="130"><strong>LLM gateways</strong></td>
+<td width="390"><a href="https://github.com/maximhq/bifrost"><img src="assets/icons/bifrost.png" alt="Bifrost" title="Bifrost" width="32" height="32" /></a>&nbsp;
 <a href="https://github.com/BerriAI/litellm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/litellm-dark.png" /><img src="assets/icons/litellm.png" alt="LiteLLM" title="LiteLLM" width="32" height="32" /></picture></a></td>
+</tr>
+<tr>
+<td width="130"><strong>Images &amp; workflows</strong></td>
+<td width="390"><a href="https://github.com/Comfy-Org/ComfyUI"><img src="assets/icons/comfyui.svg" alt="ComfyUI" title="ComfyUI" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/biscet/FluxStudio"><img src="assets/icons/flux-studio.svg" alt="FLUX Studio" title="FLUX Studio" width="32" height="32" /></a></td>
+<td width="130"><strong>Computer use</strong></td>
+<td width="390"><a href="https://cua.ai/docs/cua-driver/quickstart"><img src="assets/icons/cua-driver.png" alt="Qwen Desktop with CuaDriver" title="Qwen Desktop with CuaDriver" width="32" height="32" /></a>&nbsp;
+<a href="https://www.openinterpreter.com/"><img src="assets/icons/open-interpreter.svg" alt="Open Interpreter" title="Open Interpreter" width="32" height="32" /></a></td>
+</tr>
+<tr>
+<td width="130"><strong>Music &amp; audio</strong></td>
+<td width="390"><a href="https://github.com/ace-step/ACE-Step-DAW"><img src="assets/icons/ace-step-daw.png" alt="ACE-Step DAW" title="ACE-Step DAW" width="32" height="32" /></a>&nbsp;
+<a href="https://flowmusic.google/"><img src="assets/icons/google-flow-music.png" alt="Google Flow Music" title="Google Flow Music" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/biscet/Navidrome"><img src="assets/icons/navidrome.svg" alt="Navidrome Studio" title="Navidrome Studio" width="32" height="32" /></a></td>
+<td width="130"><strong>Speech recognition</strong></td>
+<td width="390"><a href="https://github.com/openai/whisper"><img src="assets/icons/whisper.svg" alt="OpenAI Whisper" title="OpenAI Whisper" width="32" height="32" /></a>&nbsp;
+<a href="https://github.com/SYSTRAN/faster-whisper"><img src="assets/icons/faster-whisper.png" alt="faster-whisper" title="faster-whisper" width="32" height="32" /></a></td>
 </tr>
 </tbody>
 </table>
