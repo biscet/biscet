@@ -11,12 +11,12 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <table width="100%">
 <tr>
 <td width="5000" height="88" valign="middle">
-  <p><strong><a href="https://github.com/users/biscet/projects/2"><img src="assets/icons/project-table.svg" alt="" width="16" height="16" align="absmiddle" />&ensp;Self-Hosted Apps</a></strong></p>
-  <p>Apps I host myself.</p>
+  <p><a href="https://github.com/users/biscet/projects/2"><img src="assets/icons/project-table.svg" alt="" width="24" height="16" align="absmiddle" /><strong>Self-Hosted Apps</strong></a></p>
+  <p><strong>Apps I host myself.</strong></p>
 </td>
 <td width="5000" height="88" valign="middle">
-  <p><strong><a href="https://github.com/users/biscet/projects/1"><img src="assets/icons/project-table.svg" alt="" width="16" height="16" align="absmiddle" />&ensp;AI &amp; ML</a></strong></p>
-  <p>My experiments with local AI models.</p>
+  <p><a href="https://github.com/users/biscet/projects/1"><img src="assets/icons/project-table.svg" alt="" width="24" height="16" align="absmiddle" /><strong>AI &amp; ML</strong></a></p>
+  <p><strong>My experiments with local AI models.</strong></p>
 </td>
 </tr>
 </table>
