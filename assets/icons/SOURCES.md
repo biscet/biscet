@@ -35,6 +35,7 @@ The Vane icon is the 256 × 256 image from its original ICO file, saved as a PNG
 
 ## Additional tooling and technology icons
 
+- [GitHub Projects table icon](https://github.com/primer/octicons/blob/main/icons/table-16.svg) from Primer Octicons, with light and dark colors.
 - [Bifrost](https://raw.githubusercontent.com/maximhq/bifrost/dev/docs/favicon.png)
 - [C](https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg)
 - [CSS3](https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg)
