@@ -148,15 +148,15 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <tr><th width="200" align="left">Type</th><th width="610" align="left">Repository</th><th width="220" align="right">All-time downloads</th></tr>
 </thead>
 <tbody>
-<tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B">GLM-5.3-Flash-34B-A17B</a></td><td align="right">1,193</td></tr>
+<tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B">GLM-5.3-Flash-34B-A17B</a></td><td align="right">1,256</td></tr>
 <tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility">GLM-5.3-Flash-34B-A17B-Utility</a></td><td align="right">16</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2">Whittle-35B-A3B-DFlash2</a></td><td align="right">331</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-Vision">Whittle-35B-A3B-Vision</a></td><td align="right">537</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic">CodeThinker-DeepSeek-Agentic</a></td><td align="right">882</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite">DFlash-Codex-TraceMix-Lite</a></td><td align="right">348</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix">DFlash-DeepSeek-TraceMix</a></td><td align="right">1,053</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix">PostPrune-Codex-TraceMix</a></td><td align="right">103</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/SonicRank-Codex-10K">SonicRank-Codex-10K</a></td><td align="right">254</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2">Whittle-35B-A3B-DFlash2</a></td><td align="right">332</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-Vision">Whittle-35B-A3B-Vision</a></td><td align="right">598</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic">CodeThinker-DeepSeek-Agentic</a></td><td align="right">893</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite">DFlash-Codex-TraceMix-Lite</a></td><td align="right">356</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix">DFlash-DeepSeek-TraceMix</a></td><td align="right">1,056</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix">PostPrune-Codex-TraceMix</a></td><td align="right">117</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/SonicRank-Codex-10K">SonicRank-Codex-10K</a></td><td align="right">265</td></tr>
 </tbody>
 </table>
 
@@ -171,16 +171,16 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <tr><th width="200" align="left">Type</th><th width="610" align="left">Repository</th><th width="220" align="right">All-time downloads</th></tr>
 </thead>
 <tbody>
-<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a></td><td align="right">927</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MERT-V1-Expansion">Oboro-MERT-V1-Expansion</a></td><td align="right">161</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a></td><td align="right">146</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a></td><td align="right">931</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MERT-V1-Expansion">Oboro-MERT-V1-Expansion</a></td><td align="right">167</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a></td><td align="right">189</td></tr>
 </tbody>
 </table>
 
 <!-- OBORO_ALL_TIME_DOWNLOADS:END -->
 
 <!-- HF_TOTAL_DOWNLOADS:START -->
-**Total Models and Datasets Downloads** · **5,951** all-time
+**Total Models and Datasets Downloads** · **6,176** all-time
 <!-- HF_TOTAL_DOWNLOADS:END -->
 
 <br>
