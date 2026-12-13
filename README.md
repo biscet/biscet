@@ -95,7 +95,7 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 <br>
 
-### AI projects, models & datasets
+### Projects, models & datasets
 
 <table width="100%">
 <thead>
@@ -114,6 +114,10 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <tr>
 <td><a href="https://github.com/biscet/Navidrome">Navidrome</a></td>
 <td>Streams a self-hosted music library across devices and uses local AI to help listeners discover music.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/biscet/TCG-Binder">TCG Binder</a></td>
+<td>Tracks Pokémon TCG, Berserk and custom card collections on your own server. Build decks, track prices and draft against bots.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/biscet/FluxStudio">FluxStudio</a></td>
