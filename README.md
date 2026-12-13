@@ -150,15 +150,15 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <tr><th width="200" align="left">Type</th><th width="610" align="left">Repository</th><th width="220" align="right">All-time downloads</th></tr>
 </thead>
 <tbody>
-<tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B">GLM-5.3-Flash-34B-A17B</a></td><td align="right">1,398</td></tr>
-<tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility">GLM-5.3-Flash-34B-A17B-Utility</a></td><td align="right">16</td></tr>
+<tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B">GLM-5.3-Flash-34B-A17B</a></td><td align="right">1,493</td></tr>
+<tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility">GLM-5.3-Flash-34B-A17B-Utility</a></td><td align="right">17</td></tr>
 <tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2">Whittle-35B-A3B-DFlash2</a></td><td align="right">340</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-Vision">Whittle-35B-A3B-Vision</a></td><td align="right">601</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic">CodeThinker-DeepSeek-Agentic</a></td><td align="right">900</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite">DFlash-Codex-TraceMix-Lite</a></td><td align="right">368</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix">DFlash-DeepSeek-TraceMix</a></td><td align="right">1,061</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix">PostPrune-Codex-TraceMix</a></td><td align="right">121</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/SonicRank-Codex-10K">SonicRank-Codex-10K</a></td><td align="right">270</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-Vision">Whittle-35B-A3B-Vision</a></td><td align="right">623</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic">CodeThinker-DeepSeek-Agentic</a></td><td align="right">909</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite">DFlash-Codex-TraceMix-Lite</a></td><td align="right">376</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix">DFlash-DeepSeek-TraceMix</a></td><td align="right">1,069</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix">PostPrune-Codex-TraceMix</a></td><td align="right">123</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/SonicRank-Codex-10K">SonicRank-Codex-10K</a></td><td align="right">275</td></tr>
 </tbody>
 </table>
 
@@ -173,8 +173,8 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <tr><th width="200" align="left">Type</th><th width="610" align="left">Repository</th><th width="220" align="right">All-time downloads</th></tr>
 </thead>
 <tbody>
-<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a></td><td align="right">965</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MERT-V1-Expansion">Oboro-MERT-V1-Expansion</a></td><td align="right">170</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a></td><td align="right">985</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MERT-SBS">Oboro-MERT-SBS</a></td><td align="right">173</td></tr>
 <tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a></td><td align="right">197</td></tr>
 </tbody>
 </table>
@@ -182,7 +182,7 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <!-- OBORO_ALL_TIME_DOWNLOADS:END -->
 
 <!-- HF_TOTAL_DOWNLOADS:START -->
-**Total Models and Datasets Downloads** · **6,407** all-time
+**Total Models and Datasets Downloads** · **6,580** all-time
 <!-- HF_TOTAL_DOWNLOADS:END -->
 
 <br>
