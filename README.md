@@ -180,6 +180,7 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a></td><td align="right">985</td></tr>
 <tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-CLAP-SBS">Oboro-CLAP-SBS</a></td><td align="right">0</td></tr>
 <tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MERT-SBS">Oboro-MERT-SBS</a></td><td align="right">173</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MuQ-SBS">Oboro-MuQ-SBS</a></td><td align="right">0</td></tr>
 <tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a></td><td align="right">197</td></tr>
 </tbody>
 </table>
