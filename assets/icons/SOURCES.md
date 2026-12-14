@@ -24,7 +24,7 @@ Original artwork used for the locally cached README images. Upstream license not
 - **Material UI** — [Material UI](https://v4.material-ui.com/static/logo.png)
 - **Pngtree** — [Instagram](https://png.pngtree.com/png-vector/20221018/ourmid/pngtree-instagram-icon-png-image_6315974.png)
 - **reduxjs/redux** — [Redux](https://raw.githubusercontent.com/reduxjs/redux/master/logo/logo.png)
-- **Shields.io** — [Portfolio badge](https://shields.io/)
+- **Shields.io** — [View Portfolio](https://img.shields.io/badge/View-Portfolio-4b0?style=for-the-badge)
 - **simple-icons/simple-icons** — [Expo](https://cdn.simpleicons.org/expo/64748B), [Lodash](https://cdn.simpleicons.org/lodash/3492FF), [Three.js](https://cdn.simpleicons.org/threedotjs/64748B), [Chart.js](https://cdn.simpleicons.org/chartdotjs/FF6384), [Konva](https://cdn.simpleicons.org/konva/24B7D4), [GSAP](https://cdn.simpleicons.org/gsap/0AE448), [Django](https://cdn.simpleicons.org/django/44B78B), [NGINX](https://cdn.simpleicons.org/nginx/009639), [VK](https://cdn.simpleicons.org/vk/0077FF)
 - **stryker-mutator/stryker-js** — [Stryker](https://raw.githubusercontent.com/stryker-mutator/stryker-js/master/stryker-80x80.png)
 - **vuejs/pinia** — [Pinia](https://pinia.vuejs.org/logo.svg)
