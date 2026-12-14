@@ -138,6 +138,10 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <td><a href="https://github.com/OboroAI/OboroLabs">OboroLabs</a></td>
 <td>Benchmarks LLM inference, music retrieval and ComfyUI image generation for <a href="https://github.com/OboroAI">Oboro AI</a>, which develops and optimizes models for local use.</td>
 </tr>
+<tr>
+<td><a href="https://github.com/OboroAI/OboroLoom">OboroLoom</a></td>
+<td>Finds music in local files or a Navidrome library using a description, a favorite track or a short audio clip.</td>
+</tr>
 </tbody>
 </table>
 
