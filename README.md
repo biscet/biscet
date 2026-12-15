@@ -1,3 +1,5 @@
+[<img align="right" alt="VIEW CARD" title="VIEW CARD" src="assets/icons/view-card.svg" />][website]
+
 ## Hey, I'm biscet
 
 I build web and mobile apps, from the UI to the backend. I also build desktop apps with JavaScript frameworks, work with data, and automate routine tasks.
@@ -323,7 +325,12 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <!-- PRIVATE_LANGUAGE_STATS:END -->
 
 <p>
-  <a href="mailto:befealmellow@gmail.com"><img src="assets/contacts/gmail.svg" alt="GMAIL" width="224" height="44" align="top" /></a>
+  <a href="mailto:befealmellow@gmail.com"><img src="assets/contacts/gmail.svg" alt="GMAIL" width="224" height="44" align="top" /></a><br>
+  <a href="https://t.me/biscet16581"><img src="assets/contacts/telegram.svg" alt="Telegram" width="224" height="44" align="top" /></a><br>
+  <a href="https://x.com/biscet16581"><img src="assets/contacts/x.svg" alt="X" width="224" height="44" align="top" /></a><br>
+  <a href="https://vk.com/id607761386"><img src="assets/contacts/vk.svg" alt="VK" width="224" height="44" align="top" /></a>
 </p>
 
 <br clear="both" />
+
+[website]: https://biscet-card.vercel.app/
