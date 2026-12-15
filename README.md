@@ -1,6 +1,6 @@
 [<img align="right" alt="VIEW CARD" title="VIEW CARD" src="assets/icons/view-card.svg" />][website]
 
-## Hey, I'm biscet
+## Hey, I'm Egor Prokhorov
 
 I build web and mobile apps, from the UI to the backend. I also build desktop apps with JavaScript frameworks, work with data, and automate routine tasks.
 
