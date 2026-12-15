@@ -105,10 +105,12 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <tr><th width="200" align="left">Type</th><th width="610" align="left">Repository</th><th width="220" align="right">All-time downloads</th></tr>
 </thead>
 <tbody>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Aria-1.0">Oboro-Aria-1.0</a></td><td align="right">0</td></tr>
 <tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a></td><td align="right">1,016</td></tr>
 <tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-CLAP-SBS">Oboro-CLAP-SBS</a></td><td align="right">236</td></tr>
 <tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MERT-SBS">Oboro-MERT-SBS</a></td><td align="right">588</td></tr>
 <tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MuQ-SBS">Oboro-MuQ-SBS</a></td><td align="right">4</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Benchmark">SBS-Music-Benchmark</a></td><td align="right">0</td></tr>
 <tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a></td><td align="right">220</td></tr>
 </tbody>
 </table>
