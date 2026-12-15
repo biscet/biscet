@@ -28,7 +28,7 @@ jobs:
       - name: Update downloads from Hugging Face API
         run: python .github/scripts/update_hf_downloads.py
 
-      - name: Commit updated profile assets and statistics
+      - name: Commit updated download statistics
         run: |
           if git diff --quiet -- README.md; then
             echo "No changes to commit."
