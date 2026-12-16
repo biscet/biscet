@@ -6,24 +6,24 @@
 <defs><clipPath id="bar-clip"><rect x="40" y="76" width="370" height="10" rx="5"/></clipPath></defs>
 <g clip-path="url(#bar-clip)">
 <rect x="40" y="76" width="370" height="10" fill="#30363d"/>
-<rect x="40.000" y="76" width="234.681" height="10" fill="#3178c6"/>
-<rect x="274.681" y="76" width="40.235" height="10" fill="#f34b7d"/>
-<rect x="314.916" y="76" width="19.758" height="10" fill="#f1e05a"/>
-<rect x="334.674" y="76" width="17.974" height="10" fill="#b07219"/>
-<rect x="352.648" y="76" width="10.879" height="10" fill="#00add8"/>
-<rect x="363.528" y="76" width="10.831" height="10" fill="#39c5bb"/>
-<rect x="374.359" y="76" width="35.641" height="10" fill="#8b949e"/>
+<rect x="40.000" y="76" width="235.350" height="10" fill="#3178c6"/>
+<rect x="275.350" y="76" width="40.422" height="10" fill="#f34b7d"/>
+<rect x="315.773" y="76" width="20.568" height="10" fill="#f1e05a"/>
+<rect x="336.341" y="76" width="18.025" height="10" fill="#b07219"/>
+<rect x="354.366" y="76" width="10.865" height="10" fill="#39c5bb"/>
+<rect x="365.231" y="76" width="9.369" height="10" fill="#dea584"/>
+<rect x="374.600" y="76" width="35.400" height="10" fill="#8b949e"/>
 </g>
 <circle cx="45" cy="121" r="6" fill="#3178c6"/>
-<text x="58" y="125" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c9d1d9"><title>TypeScript</title>TypeScript 63.43%</text>
+<text x="58" y="125" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c9d1d9"><title>TypeScript</title>TypeScript 63.61%</text>
 <circle cx="45" cy="154" r="6" fill="#f34b7d"/>
-<text x="58" y="158" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c9d1d9"><title>C++</title>C++ 10.87%</text>
+<text x="58" y="158" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c9d1d9"><title>C++</title>C++ 10.92%</text>
 <circle cx="45" cy="187" r="6" fill="#f1e05a"/>
-<text x="58" y="191" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c9d1d9"><title>JavaScript</title>JavaScript 5.34%</text>
+<text x="58" y="191" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c9d1d9"><title>JavaScript</title>JavaScript 5.56%</text>
 <circle cx="242" cy="121" r="6" fill="#b07219"/>
-<text x="255" y="125" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c9d1d9"><title>Java</title>Java 4.86%</text>
-<circle cx="242" cy="154" r="6" fill="#00add8"/>
-<text x="255" y="158" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c9d1d9"><title>Go</title>Go 2.94%</text>
-<circle cx="242" cy="187" r="6" fill="#39c5bb"/>
-<text x="255" y="191" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c9d1d9"><title>C</title>C 2.93%</text>
+<text x="255" y="125" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c9d1d9"><title>Java</title>Java 4.87%</text>
+<circle cx="242" cy="154" r="6" fill="#39c5bb"/>
+<text x="255" y="158" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c9d1d9"><title>C</title>C 2.94%</text>
+<circle cx="242" cy="187" r="6" fill="#dea584"/>
+<text x="255" y="191" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#c9d1d9"><title>Rust</title>Rust 2.53%</text>
 </svg>
