@@ -59,7 +59,7 @@ def fetch_downloads(owner: str, kind: str) -> dict[str, int]:
     return counts
 
 
-def replace_stats_block(readme: str, start: str, end: str, lines: list[str]) -> str:
+def replace_stats_block(readme: str, start: str, end: str, content: str) -> str:
     """Replace one marked statistics block, preserving the rest of the README."""
     if readme.count(start) != 1 or readme.count(end) != 1:
         raise ValueError(f"Expected exactly one download statistics block: {start}")
@@ -67,9 +67,12 @@ def replace_stats_block(readme: str, start: str, end: str, lines: list[str]) -> 
         raise ValueError(f"Download statistics markers are out of order: {start}")
 
     before, remainder = readme.split(start, 1)
-    _, after = remainder.split(end, 1)
-    block = "\n".join([start, *lines, end])
-    return before + block + after
+    current, after = remainder.split(end, 1)
+    pattern = r"[\d,]+" if start == TOTAL_START else r"\n(?:<tr>[^\n]*</tr>\n)+"
+    if not re.fullmatch(pattern, current):
+        raise ValueError(f"Unexpected README content inside statistics block: {start}")
+
+    return before + start + content + end + after
 
 
 def main() -> None:
@@ -98,22 +101,12 @@ def main() -> None:
 
             total_downloads += sum(counts.values())
 
-        lines = [
-            "",
-            '<table width="100%">',
-            "<thead>",
-            '<tr><th width="200" align="left">Type</th><th width="610" align="left">Repository</th>'
-            '<th width="220" align="right">All-time downloads</th></tr>',
-            "</thead>",
-            "<tbody>",
-        ]
-        for rows in groups.values():
-            lines.extend(rows)
-        lines.extend(["</tbody>", "</table>", ""])
-        updated = replace_stats_block(updated, start, end, lines)
+        rows = [row for group in groups.values() for row in group]
+        if not rows:
+            raise ValueError(f"No public models or datasets returned for {owner}")
+        updated = replace_stats_block(updated, start, end, "\n" + "\n".join(rows) + "\n")
 
-    total_line = f"**Total Models and Datasets Downloads** · **{total_downloads:,}** all-time"
-    updated = replace_stats_block(updated, TOTAL_START, TOTAL_END, [total_line])
+    updated = replace_stats_block(updated, TOTAL_START, TOTAL_END, f"{total_downloads:,}")
 
     if updated != original:
         readme.write_text(updated, encoding="utf-8")

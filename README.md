@@ -75,13 +75,12 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 #### [biscet on Hugging Face](https://huggingface.co/biscet)
 
-<!-- HF_ALL_TIME_DOWNLOADS:START -->
-
 <table width="100%">
 <thead>
 <tr><th width="200" align="left">Type</th><th width="610" align="left">Repository</th><th width="220" align="right">All-time downloads</th></tr>
 </thead>
 <tbody>
+<!-- HF_ALL_TIME_DOWNLOADS:START -->
 <tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B">GLM-5.3-Flash-34B-A17B</a></td><td align="right">1,623</td></tr>
 <tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility">GLM-5.3-Flash-34B-A17B-Utility</a></td><td align="right">17</td></tr>
 <tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2">Whittle-35B-A3B-DFlash2</a></td><td align="right">340</td></tr>
@@ -91,20 +90,18 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix">DFlash-DeepSeek-TraceMix</a></td><td align="right">1,086</td></tr>
 <tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix">PostPrune-Codex-TraceMix</a></td><td align="right">135</td></tr>
 <tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/SonicRank-Codex-10K">SonicRank-Codex-10K</a></td><td align="right">301</td></tr>
+<!-- HF_ALL_TIME_DOWNLOADS:END -->
 </tbody>
 </table>
 
-<!-- HF_ALL_TIME_DOWNLOADS:END -->
-
 #### [Oboro AI on Hugging Face](https://huggingface.co/oboro-ai)
-
-<!-- OBORO_ALL_TIME_DOWNLOADS:START -->
 
 <table width="100%">
 <thead>
 <tr><th width="200" align="left">Type</th><th width="610" align="left">Repository</th><th width="220" align="right">All-time downloads</th></tr>
 </thead>
 <tbody>
+<!-- OBORO_ALL_TIME_DOWNLOADS:START -->
 <tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Aria-1.0">Oboro-Aria-1.0</a></td><td align="right">23</td></tr>
 <tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a></td><td align="right">1,069</td></tr>
 <tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-CLAP-SBS">Oboro-CLAP-SBS</a></td><td align="right">251</td></tr>
@@ -112,19 +109,16 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 <tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MuQ-SBS">Oboro-MuQ-SBS</a></td><td align="right">630</td></tr>
 <tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Benchmark">SBS-Music-Benchmark</a></td><td align="right">23</td></tr>
 <tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a></td><td align="right">269</td></tr>
+<!-- OBORO_ALL_TIME_DOWNLOADS:END -->
 </tbody>
 </table>
 
-<!-- OBORO_ALL_TIME_DOWNLOADS:END -->
-
-<!-- HF_TOTAL_DOWNLOADS:START -->
-**Total Models and Datasets Downloads** · **8,377** all-time
-<!-- HF_TOTAL_DOWNLOADS:END -->
+**Total Models and Datasets Downloads** · **<!-- HF_TOTAL_DOWNLOADS:START -->8,377<!-- HF_TOTAL_DOWNLOADS:END -->** all-time
 
 ---
 
 <details>
-<summary><h3>Local &amp; Cloud AI tooling</h3></summary>
+<summary><strong>Local &amp; Cloud AI tooling</strong></summary>
 
 <table width="100%">
 <thead>
@@ -190,10 +184,8 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 </details>
 
----
-
 <details>
-<summary><h3>Technologies I use</h3></summary>
+<summary><strong>Technologies I use</strong></summary>
 
 <table width="100%">
 <thead>
@@ -318,13 +310,11 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 
 ## Links
 
-<!-- PRIVATE_LANGUAGE_STATS:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=05933a9a864f" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg?v=05933a9a864f" />
-  <img align="right" src="assets/languages-light.svg?v=05933a9a864f" alt="Most used languages, including private repositories" width="360" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg" />
+  <img align="right" src="assets/languages-light.svg" alt="Most used languages, including private repositories" width="360" />
 </picture>
-<!-- PRIVATE_LANGUAGE_STATS:END -->
 
 <p>
   <a href="mailto:befealmellow@gmail.com"><img src="assets/contacts/gmail.svg" alt="GMAIL" width="224" height="44" align="top" /></a><br>

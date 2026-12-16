@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: hf-download-stats
+  group: profile-stats-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Check out profile repository
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -27,6 +29,11 @@ jobs:
 
       - name: Update downloads from Hugging Face API
         run: python .github/scripts/update_hf_downloads.py
+
+      - name: Verify README layout before committing
+        run: |
+          git diff --check -- README.md
+          git show HEAD:README.md | python .github/scripts/check_readme_layout.py
 
       - name: Commit updated download statistics
         run: |

@@ -1,5 +1,4 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { createHash } from 'node:crypto';
+import { mkdir, writeFile } from 'node:fs/promises';
 
 const profileOwner = 'biscet';
 const organization = 'OboroAI';
@@ -166,28 +165,5 @@ await Promise.all([
   writeFile('assets/languages-dark.svg', darkSvg),
   writeFile('assets/languages-light.svg', lightSvg),
 ]);
-
-const fingerprint = createHash('sha256').update(darkSvg + lightSvg).digest('hex').slice(0, 12);
-const darkUrl = 'assets/languages-dark.svg?v=' + fingerprint;
-const lightUrl = 'assets/languages-light.svg?v=' + fingerprint;
-const card = [
-  '<!-- PRIVATE_LANGUAGE_STATS:START -->',
-  '<picture>',
-  '  <source media="(prefers-color-scheme: dark)" srcset="' + darkUrl + '" />',
-  '  <source media="(prefers-color-scheme: light)" srcset="' + lightUrl + '" />',
-  '  <img align="right" src="' + lightUrl + '" alt="Most used languages, including private repositories" width="360" />',
-  '</picture>',
-  '<!-- PRIVATE_LANGUAGE_STATS:END -->',
-].join('\n');
-
-const originalReadme = await readFile('README.md', 'utf8');
-const managedCard = /<!-- PRIVATE_LANGUAGE_STATS:START -->[\s\S]*?<!-- PRIVATE_LANGUAGE_STATS:END -->/;
-const originalCard = /<picture>\s*<source[\s\S]*?github-stats-extended\.vercel\.app\/api\/top-langs[\s\S]*?<\/picture>/;
-const pattern = managedCard.test(originalReadme) ? managedCard : originalCard;
-if (!pattern.test(originalReadme)) {
-  throw new Error('Cannot locate the language card in README.md; no README changes were made.');
-}
-const updatedReadme = originalReadme.replace(pattern, card);
-if (updatedReadme !== originalReadme) await writeFile('README.md', updatedReadme);
 
 console.log('Language cards refreshed. Repositories checked: ' + repositories.size + '. With language data: ' + repositoriesWithLanguages + '. Languages found: ' + sorted.length + '.');
