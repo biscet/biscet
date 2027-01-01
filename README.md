@@ -81,23 +81,23 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 </thead>
 <tbody>
 <!-- HF_ALL_TIME_DOWNLOADS:START -->
-<tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B">GLM-5.3-Flash-34B-A17B</a></td><td align="right">2,567</td></tr>
+<tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B">GLM-5.3-Flash-34B-A17B</a></td><td align="right">2,606</td></tr>
 <tr><td>Model (experiment)</td><td><a href="https://huggingface.co/biscet/GLM-5.3-Flash-34B-A17B-Utility">GLM-5.3-Flash-34B-A17B-Utility</a></td><td align="right">21</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Mistral-5-Nano-95B-A7B-ABLITERATED-LoRA">Mistral-5-Nano-95B-A7B-ABLITERATED-LoRA</a></td><td align="right">154</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Mistral-5-Nano-95B-A7B-IQ3_S">Mistral-5-Nano-95B-A7B-IQ3_S</a></td><td align="right">1,987</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Mistral-5-Nano-95B-A7B-IQ3_XXS">Mistral-5-Nano-95B-A7B-IQ3_XXS</a></td><td align="right">2,144</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Mistral-5-Nano-95B-A7B-MXFP4_MIX">Mistral-5-Nano-95B-A7B-MXFP4_MIX</a></td><td align="right">2,008</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Qwen4-35B-A3B-ABLITERATED-LoRA">Qwen4-35B-A3B-ABLITERATED-LoRA</a></td><td align="right">105</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Qwen4-35B-A3B-Q4-VOLTA">Qwen4-35B-A3B-Q4-VOLTA</a></td><td align="right">2,541</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Qwen4-35B-A3B-Q4-VOLTA-FAST">Qwen4-35B-A3B-Q4-VOLTA-FAST</a></td><td align="right">1,255</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Qwen4-35B-A3B-Q4-VOLTA-MTP">Qwen4-35B-A3B-Q4-VOLTA-MTP</a></td><td align="right">68</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2">Whittle-35B-A3B-DFlash2</a></td><td align="right">370</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-Vision">Whittle-35B-A3B-Vision</a></td><td align="right">699</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic">CodeThinker-DeepSeek-Agentic</a></td><td align="right">1,384</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite">DFlash-Codex-TraceMix-Lite</a></td><td align="right">664</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix">DFlash-DeepSeek-TraceMix</a></td><td align="right">1,276</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix">PostPrune-Codex-TraceMix</a></td><td align="right">304</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/SonicRank-Codex-10K">SonicRank-Codex-10K</a></td><td align="right">495</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Mistral-5-Nano-95B-A7B-ABLITERATED-LoRA">Mistral-5-Nano-95B-A7B-ABLITERATED-LoRA</a></td><td align="right">270</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Mistral-5-Nano-95B-A7B-IQ3_S">Mistral-5-Nano-95B-A7B-IQ3_S</a></td><td align="right">4,346</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Mistral-5-Nano-95B-A7B-IQ3_XXS">Mistral-5-Nano-95B-A7B-IQ3_XXS</a></td><td align="right">2,762</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Mistral-5-Nano-95B-A7B-MXFP4_MIX">Mistral-5-Nano-95B-A7B-MXFP4_MIX</a></td><td align="right">2,566</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Qwen4-35B-A3B-ABLITERATED-LoRA">Qwen4-35B-A3B-ABLITERATED-LoRA</a></td><td align="right">118</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Qwen4-35B-A3B-Q4-VOLTA">Qwen4-35B-A3B-Q4-VOLTA</a></td><td align="right">2,565</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Qwen4-35B-A3B-Q4-VOLTA-FAST">Qwen4-35B-A3B-Q4-VOLTA-FAST</a></td><td align="right">1,279</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Qwen4-35B-A3B-Q4-VOLTA-MTP">Qwen4-35B-A3B-Q4-VOLTA-MTP</a></td><td align="right">75</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-DFlash2">Whittle-35B-A3B-DFlash2</a></td><td align="right">371</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/biscet/Whittle-35B-A3B-Vision">Whittle-35B-A3B-Vision</a></td><td align="right">702</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/CodeThinker-DeepSeek-Agentic">CodeThinker-DeepSeek-Agentic</a></td><td align="right">1,450</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-Codex-TraceMix-Lite">DFlash-Codex-TraceMix-Lite</a></td><td align="right">684</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/DFlash-DeepSeek-TraceMix">DFlash-DeepSeek-TraceMix</a></td><td align="right">1,299</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/PostPrune-Codex-TraceMix">PostPrune-Codex-TraceMix</a></td><td align="right">321</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/biscet/SonicRank-Codex-10K">SonicRank-Codex-10K</a></td><td align="right">507</td></tr>
 <!-- HF_ALL_TIME_DOWNLOADS:END -->
 </tbody>
 </table>
@@ -110,19 +110,19 @@ I prepare datasets, fine-tune language models, and optimize inference with llama
 </thead>
 <tbody>
 <!-- OBORO_ALL_TIME_DOWNLOADS:START -->
-<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Aria-1.0">Oboro-Aria-1.0</a></td><td align="right">795</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Aria-1.1">Oboro-Aria-1.1</a></td><td align="right">1,167</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a></td><td align="right">2,128</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-CLAP-SBS">Oboro-CLAP-SBS</a></td><td align="right">320</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MERT-SBS">Oboro-MERT-SBS</a></td><td align="right">675</td></tr>
-<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MuQ-SBS">Oboro-MuQ-SBS</a></td><td align="right">701</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Benchmark">SBS-Music-Benchmark</a></td><td align="right">870</td></tr>
-<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a></td><td align="right">1,507</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Aria-1.0">Oboro-Aria-1.0</a></td><td align="right">798</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Aria-1.1">Oboro-Aria-1.1</a></td><td align="right">1,174</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-Blink-1.0">Oboro-Blink-1.0</a></td><td align="right">2,135</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-CLAP-SBS">Oboro-CLAP-SBS</a></td><td align="right">324</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MERT-SBS">Oboro-MERT-SBS</a></td><td align="right">679</td></tr>
+<tr><td>Model</td><td><a href="https://huggingface.co/oboro-ai/Oboro-MuQ-SBS">Oboro-MuQ-SBS</a></td><td align="right">704</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Benchmark">SBS-Music-Benchmark</a></td><td align="right">902</td></tr>
+<tr><td>Dataset</td><td><a href="https://huggingface.co/datasets/oboro-ai/SBS-Music-Training">SBS-Music-Training</a></td><td align="right">1,522</td></tr>
 <!-- OBORO_ALL_TIME_DOWNLOADS:END -->
 </tbody>
 </table>
 
-**Total Models and Datasets Downloads** · **<!-- HF_TOTAL_DOWNLOADS:START -->26,205<!-- HF_TOTAL_DOWNLOADS:END -->** all-time
+**Total Models and Datasets Downloads** · **<!-- HF_TOTAL_DOWNLOADS:START -->30,180<!-- HF_TOTAL_DOWNLOADS:END -->** all-time
 
 ---
 
